@@ -7,6 +7,18 @@
 | Support | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) | 
 | Additional Materials  | [Submit creative assignments](https://forms.gle/S9tmvpGnukQ2TszW7)<br>[Assignment responses](https://docs.google.com/spreadsheets/d/1F9BnjuL5E5pQlCdC39Edf3TqifXJjRpuKlkNkJkvu1c/edit?resourcekey#gid=389962032)<br>[Our Miro board](https://tinyurl.com/icm23-on-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2023-Code)<br>p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
 
+## Contents
+
+- [About Our
+  Course](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#about-our-course)
+- Week 8 • Oct 31 • Images, Pixels, Color
+- Week 9 • Nov 7 • Video and Body Point Estimation
+- Week 10 • Nov 14 • Sound
+- Week 11 • Nov 21 • Some Text, Mostly Data
+- Week 12 • Nov 28 • Final Project Proposals
+- Week 13 • Dec 5 • Final Project User Testing
+- Week 14 • Dec 12 • Final Project Presentations
+
 ## About Our Course
 
 ### Goals
