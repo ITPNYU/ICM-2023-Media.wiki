@@ -6,5 +6,5 @@
 * Answers to ball object questions:
    * [Click to delete](https://editor.p5js.org/icm4.0/sketches/n9oV2lC7a)
    * [Collide to change color](https://editor.p5js.org/icm4.0/sketches/4vGrbEnxq)
-   * [Collide to toggle color](https://editor.p5js.org/icm4.0/sketches/JxrsLrjjG)
+   * [Collide to toggle color](https://editor.p5js.org/icm4.0/sketches/JxrsLrjjG) <-- This is the one that re-uses the logic we figured out for the toggle lightswitch in week 3. [Code](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
    * [Collide to delete](https://editor.p5js.org/icm4.0/sketches/n_RCSIJud)
