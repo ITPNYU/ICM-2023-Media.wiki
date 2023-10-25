@@ -1,7 +1,7 @@
 # Week 8
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
-   - [All the ways to create images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit?usp=sharing)
+   - [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
    - [loadImage() versus createImage()](https://editor.p5js.org/icm4.0/sketches/RLUksvNDc)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
