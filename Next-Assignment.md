@@ -2,9 +2,9 @@
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
    - [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
-   - [loadImage() versus createImage()](https://editor.p5js.org/icm4.0/sketches/RLUksvNDc)
+   - [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
-   - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
+   - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
    - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/eW8CgcFKWs)
    - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
    - [Walking color space with HSB and mouseX](https://editor.p5js.org/icm4.0/sketches/B8y-PccHw)
