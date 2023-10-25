@@ -1,6 +1,6 @@
 # Week 8
 * RESOURCES FROM CLASS:
-   - [Pixels Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
+   - [Pixels Part 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
    - [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
    - [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
