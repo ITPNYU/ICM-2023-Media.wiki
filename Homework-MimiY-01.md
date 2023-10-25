@@ -11,7 +11,7 @@
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1VIURNvXj002TenseNDFxlw6RO8T8Oqfs/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
    - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
    * [Why isn't the sky blue? and other questions about how we see(?) or construct color.](https://radiolab.org/episodes/211119-colors)
