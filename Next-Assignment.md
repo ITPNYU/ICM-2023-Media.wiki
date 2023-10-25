@@ -5,10 +5,9 @@
    - [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
-   - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/eW8CgcFKWs)
+   - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/ZsjXSIVi0)
    - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
-   - [Walking color space with HSB and mouseX](https://editor.p5js.org/icm4.0/sketches/B8y-PccHw)
-
+ 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1VIURNvXj002TenseNDFxlw6RO8T8Oqfs/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
    - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
