@@ -11,7 +11,7 @@
 
 - [About Our
   Course](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#about-our-course)
-- Week 8 • Oct 31 • Images, Pixels, Color
+- [Week 8 • Oct 31 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen#week-8--oct-31--images-pixels-color)
 - Week 9 • Nov 7 • Video and Body Point Estimation
 - Week 10 • Nov 14 • Sound
 - Week 11 • Nov 21 • Some Text, Mostly Data
@@ -71,3 +71,128 @@ A big part of learning at ITP is learning from each other. Share your work and i
 *Log in to your NYU account to access the document.
 
 **If you are struggling with the weekly assignments, put your energy into writing about what didn't work and how you tried to solve it. It is totally okay to vent your frustrations. Document your work to reference later and to help you synthesize what you did and tried to do.
+
+## Week 8 • Oct 31 • Images, Pixels, Color
+
+### In class
+
+- More presentations
+- Overview of ICM Media
+- Image files
+- Objects with images
+- Pixel regions
+- Pixel manipulation
+
+### Examples
+
+- Syllabus resources
+  - [Pixels as Data](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
+  - [Computational
+    Color](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+- Media resources
+  - [Supported media type and formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+  - [Pxhere](https://pxhere.com/) | [Unsplash](https://unsplash.com/) |
+    [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) or your
+    own?
+- p5 examples
+  - [All the ways to create
+    images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
+  - [Getting started with image
+    files](https://editor.p5js.org/enickles/sketches/lYPFjCm3Q)
+  - [Animating images](https://editor.p5js.org/enickles/sketches/uyKCj60qp)
+  - [Objects with the same
+    image](https://editor.p5js.org/enickles/sketches/wfByT46nj)
+  - [Working with many
+    images](https://editor.p5js.org/enickles/sketches/M9zeJDplU)
+  - [Pixel and pixel region
+    info](https://editor.p5js.org/enickles/sketches/jBVC0nR3O)
+  - [Objects of pixel
+    regions](https://editor.p5js.org/enickles/sketches/3LnRaojSa)
+  - [Demonstrating alpha](https://editor.p5js.org/enickles/sketches/4Of5VFSVk)
+  - [Canvas pixel array](https://editor.p5js.org/enickles/sketches/RCv3mcg7m)
+  - [Image pixel array - change pixel
+    color](https://editor.p5js.org/enickles/sketches/vOAIJ5XyT)
+  - [Pixelated image using pixel array - just get pixel
+    color](https://editor.p5js.org/enickles/sketches/wz1nTGnbJ)
+  - [Pixelated image with
+    `get()`](https://editor.p5js.org/enickles/sketches/iCth9EfTi)
+  - Color (if we have time)
+    - [Color functions](https://editor.p5js.org/enickles/sketches/ndi2_RD4_)
+    - [Walking color space with HSB and
+      mouseX](https://editor.p5js.org/enickles/sketches/cMXkUYa3D)
+    - [Simple palette
+      generator](https://editor.p5js.org/enickles/sketches/BFv381r6_)
+    - [Computational
+      color](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+- Related projects
+  - [gämma by p1xelfool](https://feralfile.com/exhibitions/gamma-mev)
+  - [Joiri Minaya’s
+    #dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch)
+  - [Photomontage by Sohei
+    Nishino](https://www.nytimes.com/interactive/2021/10/06/magazine/sohei-nishino-waves-photographs.html)*
+  - [Four Artworks by Kensuke Koike, Photographs by Tommy Kha for The Myth of
+    Asian American
+    Identity](https://www.nytimes.com/2021/10/05/magazine/asian-american-identity.html)*
+  - [The Constructed Self by Karen
+    Navarro](https://www.karennavarroph.com/the-constructed-self)
+  - [The Moment We Meet by Hsin-Chien
+    Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
+  - [Joiners by David
+    Hockney](https://www.google.com/search?q=David+Hockney%E2%80%99s+%E2%80%9CJoiners%E2%80%9D&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyz_m4idPsAhVEMt8KHRFxA_kQ_AUoAXoECA4QAw&biw=1304&bih=938)
+  - [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html)
+  - [Pushin' Pusheen Pixels by August
+    Luhrs](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md)
+  - [2D Water Ripple Coding
+    Challenge](https://thecodingtrain.com/challenges/102-2d-water-ripple) ([p5
+    version by Lisa
+    Jamhoury](https://editor.p5js.org/enickles/sketches/fQw37M5rs))
+  - First 1/3 of [Coding Train Coding Challenge: Slitscan Time Displacement
+    Effect](https://thecodingtrain.com/challenges/164-slitscan) using the
+    [`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images
+  - *Free NYTimes subscription via
+    [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 8
+  Worksheet](https://docs.google.com/document/d/1f0HFWWNNzt9QrELW-fZXIkU_mBpIqoemOQfFJEsbgvc/edit)
+- CREATE • PARTS OF A WHOLE
+  - Create and/or manipulate an image (or images) using pixel regions and/or
+    individual pixels to create an alternative reality than depicted in the
+    source image(s). Describe in 1-3 keywords how the result feels different
+    from the source image(s). Write a [blog
+    post](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen#creative-assignments-and-documentation)
+    documenting your process and result. Work with any kind of imagery you want.
+    Whatever you choose, you might consider these [elements of a
+    photograph](https://github.com/ellennickles/xphoto-s23/blob/main/resources/photograph-elements.md)
+    in your computational approach:
+    - Techniques and attributes: Light, focus, time, motion, vantage point/point
+      of view, framing, cropping, composition
+    - Composition: Shape, line, angle, color and tone, pattern, depth, overall
+      composition
+    - Content: Subject, background, foreground, people, story, mood/feeling,
+      symbol/metaphor, style, genre, artist's intention/purpose, meaning
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+- READ
+  - [Working with video](https://creative-coding.decontextualize.com/video/)
+    tutorial by Allison Parrish
+- WATCH
+  - [Coding Train Video
+    11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+    on capturing your webcam ~10min
+  - Video with machine learning pose estimation using ml5.js. Please note that a
+    new version of the ml5 project is currently underway, but this documentation
+    for the earlier version is still a useful introduction to the concepts:
+    - Coding Train videos [Beginner's Guide to Machine Learning with
+    ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/1-introduction)
+    and [Pose Estimation with
+    PoseNet](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-posenet/1-finding-keypoints)
+    ~40min
+    - Coding Train video [Teachable Machine: Images and
+    Snake](https://codingtrain.github.io/website-archive/TeachableMachine/)
+    ~30min
+    - [A visual and intuitive understanding of deep learning from Octavio
+    Good](https://www.youtube.com/watch?v=Oqm9vsf_hvU) (0:00 - 9:40) ~10min
+  - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
+    on video photo booths, pixel mirrors, painting with pixels, and slit-scan
+    video ~1hr 20min
