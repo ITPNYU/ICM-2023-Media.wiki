@@ -1,0 +1,56 @@
+# ICM Section 5 Info
+
+NYU ITP Fall 2023   
+12.20PM - 2.40PM Thursdays
+
+**instructor**   
+sam heckle (they/she)     
+[sam.heckle@nyu.edu](mailto:sam.heckle@nyu.edu)   
+[office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUhOZ3hYa0hLZmhmfGRlZmF1bHR8MTRhY2ZmNmM2MDQxZjc2NTI5YTVlYTQ2YjY0OTZlMjE)   
+
+## **homework submission**   
+submit your p5.js links [here](https://docs.google.com/forms/d/e/1FAIpQLSexBY386yyXOOJoEyPX1VMX05WYMINbJV0fy-hjdfpv4jwsmQ/viewform?usp=sf_link)   
+view all submissions [here](https://docs.google.com/spreadsheets/d/12lOteiPHMZ_xq7T00s3PVmtU1IqtuAIGBSvo32Vti8A/edit?resourcekey#gid=924266427)   
+
+## **additional support**
+book any and all office hours [here](https://itp.nyu.edu/help/office-hours/)   
+book coding lab appointments [here](https://codinglab.itp.io/)   
+specific resident drop in hours in **room 426 on fridays 2pm-4pm**    
+
+## **important links**
+[full coding glossary](https://docs.google.com/presentation/d/1r8xmewrH83IHGBcAxj9kMflAEl5Aw4QxyF2q0CcJanE/edit?usp=sharing)  
+
+---
+
+# Week 8
+
+**resources from class**:   
+[class 8 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md)   
+[class 8 slides](https://drive.google.com/file/d/1cPc290I-dongOsl9E80zyR2OM5RWhPt7/view?usp=sharing)  
+[worksheet review -- colliding colors](https://editor.p5js.org/samheckle/sketches/pEs3v7yN6)  
+[demo -- methods of loading images](https://editor.p5js.org/samheckle/sketches/cSnAQkpQr)  
+[demo -- pixelation](https://editor.p5js.org/samheckle/sketches/nnfpClwhu)  
+[demo -- webcam pixels](https://editor.p5js.org/samheckle/sketches/uKX33X7hr)  
+ 
+---
+**links we talked about**   
+[coding lab workshops](https://iguannalin.github.io/codinglab-bot-2023/)  
+_other html/css resources if you are curious_  
+[MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML) and [intro to CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS)  
+[Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)  
+[p5.Element reference](https://p5js.org/reference/#/p5.Element)  
+[MDN CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS)  
+[MDN CSS layout tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction) (learn about floats, flexbox, grids, etc.)  
+[Allison's browser controls](https://creative-coding.decontextualize.com/browser-controls/)  
+ 
+---
+**do**:
+1. DUE 11/2: this [worksheet](https://docs.google.com/document/d/16vIak6cJVBO2ScB6w0E_lxg7Gj3NoQn0/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+2. DUE 11/9:  
+  * Work in pairs. 
+  * Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image.
+  * Describe in 1-3 keywords how your image feels different from the source image. 
+  * Create a blog post documenting your work.
+  * Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
+
+---
