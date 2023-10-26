@@ -9,7 +9,7 @@
    - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
  
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1VIURNvXj002TenseNDFxlw6RO8T8Oqfs/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
+   - [Complete this worksheet](https://docs.google.com/document/d/17A6RF87dxhGLpDhwSxOU3DhG6Yy3tU9E/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
    - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
 
