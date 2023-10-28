@@ -25,7 +25,7 @@ photograph](https://github.com/ellennickles/xphoto-s23/blob/main/resources/photo
 in your computational approach. Here are a few ideas:
 
 - Create a [photobooth with snapshots](https://thecodingtrain.com/tracks/pixels/pixels/video-photobooth) from a camera. What happens if you [slice off sections of an image](https://thecodingtrain.com/tracks/pixels/pixels/slit-scan)?
-- Create a [painting" system that colors pixels](https://thecodingtrain.com/tracks/pixels/pixels/painting-with-pixels) according to an image or video. (Note the video provided uses old non-classes syntax for the Particle objects, [the accompanying code](https://editor.p5js.org/codingtrain/sketches/0tRpxGdaq) is updated to use classes.)
+- Create a ["painting" system that colors pixels](https://thecodingtrain.com/tracks/pixels/pixels/painting-with-pixels) according to an image or video. (Note the video provided uses old non-classes syntax for the Particle objects, [the accompanying code](https://editor.p5js.org/codingtrain/sketches/0tRpxGdaq) is updated to use classes.)
 - [These "coding challenge" videos](https://thecodingtrain.com/challenges/lang/all/topic/pixels) all demonstrate various effects with pixels. Most are coded with [Processing](https://processing.org/) rather than p5.js, but there are p5.js ports of the code. (If not, please email me!)
 
 ### Reading and Videos
