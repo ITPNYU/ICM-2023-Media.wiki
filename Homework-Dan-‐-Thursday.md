@@ -30,11 +30,19 @@ in your computational approach. Here are a few ideas:
 
 ### Reading and Videos
 
-- (before assignment) [Pixels Videos](https://thecodingtrain.com/tracks/pixels)
-- (after assignment) [Teachable Machine Videos](https://thecodingtrain.com/tracks/teachable-machine)
-- (after assignment) [Beginner's Guide to Machine Learning](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/1-introduction)—we'll be using an updated version of ml5.js that has different features and syntax than what is shown in the video, but the concepts remain the same.
-- (after assignment) [A People's Guide to AI](https://alliedmedia.org/wp-content/uploads/2020/09/peoples-guide-ai.pdf)
+#### To help with assignment
+
+- [Pixels Videos](https://thecodingtrain.com/tracks/pixels)
 - Chapters 7 (images section) of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+#### A preview of next week's material
+
+This is much too much to go through, pick and choose what interests you! I'll give an overview of everything in class.
+
+- [Teachable Machine Videos](https://thecodingtrain.com/tracks/teachable-machine)
+- [Beginner's Guide to Machine Learning](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/1-introduction)—we'll be using an updated version of ml5.js that has different features and syntax than what is shown in the video, but the concepts remain the same.
+- [A People's Guide to AI](https://alliedmedia.org/wp-content/uploads/2020/09/peoples-guide-ai.pdf)
+- [Neural Networks from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/neural-networks/)
 
 ### Questions
 
