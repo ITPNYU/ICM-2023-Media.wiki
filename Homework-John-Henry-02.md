@@ -50,9 +50,24 @@ All assignments are **due the night before class**
 
 ### [Week 8 Slides](https://docs.google.com/presentation/d/1Z6L6OkP2lu3TZI8dH9xuCMhvj0Mkqa2oMI7DzpaYO08/edit#slide=id.p)
 
+### Demos
+
+- [p5VideoKit live-tile-3x6-face-mesh](https://jht1493.net/p5VideoKit/demo/index.html?u=7&d=settings/live-tile-3x6-face-mesh.json)
+  - designed for mobile and big screen
+- [pixel-scope](https://editor.p5js.org/jht9629-nyu/sketches/_0fWGg7ni)
+  - designed for mobile
+- [images puzzle](https://editor.p5js.org/jht9629-nyu/sketches/H4XTYK58S)
+  - solve the image puzzle by clicking to swap bands
+  - designed for mobile
+- [mo-pixel-grid](https://editor.p5js.org/jht9629-nyu/sketches/7Wjlo3pPU)
+  - will be linked up to firebase backend
+  - designed for mobile
+
 ### RESOURCES FROM CLASS:
 
-- [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
+- images in p5
+  - [All the ways to work with images - sketches ](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
+  - [All the ways to create images - doc](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
 - [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
 - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
 - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
