@@ -46,12 +46,23 @@ All assignments are **due the night before class**
 
 - [Week 8 sketches for videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 
+  - [11.3: The Pixel Array Slider](https://editor.p5js.org/jht1493/sketches/UQSjHZYJL)
+
 ### [Week 8 Slides](https://docs.google.com/presentation/d/1Z6L6OkP2lu3TZI8dH9xuCMhvj0Mkqa2oMI7DzpaYO08/edit#slide=id.p)
 
-- Complete the Practice questions [in this Week 8 Exercises document](https://docs.google.com/document/d/1VO386DnY23jJ-iHe4ancr_OBcLaEcAkM/edit)
-  - start in class
+### RESOURCES FROM CLASS:
+
+- [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
+- [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
+- [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
+- [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
+- [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/ZsjXSIVi0)
 
 ### Assignment due the night before our next class:
+
+- Complete the Practice questions [in this Week 8 Exercises document](https://docs.google.com/document/d/1VO386DnY23jJ-iHe4ancr_OBcLaEcAkM/edit)
+
+  - start in class
 
 - CREATE • Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
 
