@@ -9,14 +9,14 @@
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
 * DO:
-   - Work in pairs. Due next week. Create and/or manipulate an image or video at the pixel level. No sound. The image should change over the course of the minute.
+   - Work in pairs. Due next week. Manipulate an image or video **at the pixel level***. No sound. The image should change over the course of the minute. Use the properties of color to focus our attention. 
    - Demo your experience in class:
       - Use the p5 editor's _**fullscreen**_ link to show your project fullscreen
       - Use createCanvas(windowWidth, windowHeight);
       - Position and size screen elements in relation to the canvas width and height.
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
    - Create a blog post documenting your work. Address / include the following:
-      - 1-3 words to describe the image.
+      - Choose 2-5 words to describe how the image changes over time.
       - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
 
