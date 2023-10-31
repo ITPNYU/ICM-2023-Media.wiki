@@ -126,6 +126,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
       color](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 - Related projects
   - [gämma by p1xelfool](https://feralfile.com/exhibitions/gamma-mev)
+  - [Kim Asendorf](https://teh.kim/)
   - [Joiri Minaya’s
     #dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch)
   - [Photomontage by Sohei
