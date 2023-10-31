@@ -51,3 +51,5 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- Shun -- [blog](https://shunhuang.work/icm-week1), [sketch](https://editor.p5js.org/sh7361/sketches/9o2HBaziK)
+
