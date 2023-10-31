@@ -114,8 +114,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
     color](https://editor.p5js.org/enickles/sketches/vOAIJ5XyT)
   - [Pixelated image using pixel array - just get pixel
     color](https://editor.p5js.org/enickles/sketches/wz1nTGnbJ)
-  - [Pixelated image with
-    `get()`](https://editor.p5js.org/enickles/sketches/iCth9EfTi)
   - Color (if we have time)
     - [Color functions](https://editor.p5js.org/enickles/sketches/ndi2_RD4_)
     - [Walking color space with HSB and
