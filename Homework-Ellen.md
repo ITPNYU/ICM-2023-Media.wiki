@@ -95,6 +95,11 @@ A big part of learning at ITP is learning from each other. Share your work and i
     [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) or your
     own?
 - p5 examples
+  - Rotating shapes demo series
+     - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
+     - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
+     - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+     - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
   - [All the ways to create
     images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
   - [Getting started with image
