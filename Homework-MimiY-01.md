@@ -4,9 +4,11 @@
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
    - [push() pop()](https://editor.p5js.org/icm4.0/sketches/Ry2caYVmD)
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
+   - [Delay Frames](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+   - [Worksheet: Greenish, erased, blue vertical line cat](https://editor.p5js.org/icm4.0/sketches/k8End1Cso)
 
 * DO:
    - Work in pairs. Due next week. Manipulate an image or video **at the pixel level***. No sound. The image should change over the course of the minute. Use the properties of color to focus our attention. 
