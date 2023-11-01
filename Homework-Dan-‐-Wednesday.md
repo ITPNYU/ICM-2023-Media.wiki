@@ -51,3 +51,5 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 Angel -- [blog](https://angelwong.notion.site/Week-1-Lab-A-blur-tool-459adc73739c4f79a088ad9c6f918835?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/Qiri1IlmD)
 
 Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekSeven), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/xc0KwUhpE)
+
+Alan -- [Blog](https://itp.alan.ooo/week-1-rainbow-painting/), [Rainbow Painting](https://editor.p5js.org/alanvww/sketches/S1weMm-2D)
