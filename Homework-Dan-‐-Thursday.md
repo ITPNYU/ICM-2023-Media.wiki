@@ -55,7 +55,7 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 - Parth -- [blog](https://www.notion.so/parthawe/Week-1-Pixels-e0cb289dcebe4f8d9a77d17a2b02894c?pvs=4), [sketch](https://editor.p5js.org/Parthawe/sketches/VUddTRT07)
 - Sangyu -- [blog](https://www.notion.so/sangyu-chen/Week1-abc7d4e1aa40484caa6f54f689008fb7), [sketch](https://editor.p5js.org/sangyu/sketches/NnplyPrpvd)
 - Lejing -- [blog](https://lejingqiu.notion.site/Week-8-pixels-ab84a28d7953440699f9156a25d03dfe?pvs=4), [sketch](https://editor.p5js.org/lqiuuu/sketches/vNSnUuB-S)
-- Michal -- [Blog](https://www.notion.so/michalshoshan/Week-08-YAY-eb556340f1b84849bdeb8771b04eedc7)[sketch, use your lighter to draw](<iframe src="https://editor.p5js.org/mbs9316/full/tmdvGIODe"></iframe>)
+- Michal -- [Blog](https://www.notion.so/michalshoshan/Week-08-YAY-eb556340f1b84849bdeb8771b04eedc7), [sketch use your lighter to draw](<iframe src="https://editor.p5js.org/mbs9316/full/tmdvGIODe"></iframe>)
 
 
 
