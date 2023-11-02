@@ -56,6 +56,7 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 - Sangyu -- [blog](https://www.notion.so/sangyu-chen/Week1-abc7d4e1aa40484caa6f54f689008fb7), [sketch](https://editor.p5js.org/sangyu/sketches/NnplyPrpvd)
 - Lejing -- [blog](https://lejingqiu.notion.site/Week-8-pixels-ab84a28d7953440699f9156a25d03dfe?pvs=4), [sketch](https://editor.p5js.org/lqiuuu/sketches/vNSnUuB-S)
 - Michal -- [Blog](https://www.notion.so/michalshoshan/Week-08-YAY-eb556340f1b84849bdeb8771b04eedc7),  [sketch, use your lighter to draw](https://editor.p5js.org/mbs9316/full/tmdvGIODe)
+- Georgia -- [Blog](https://georgiachen.notion.site/ICM-MEDIA-Week1-ca08ecff824f4c4497922a9da3d86027?pvs=4),  [sketch](https://editor.p5js.org/georgiachen/full/RZ8oHIEA9)
 
 
 
