@@ -54,3 +54,27 @@ _other html/css resources if you are curious_
   * Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
 
 ---
+
+# Week 9
+
+**resources from class**:   
+[class 9 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md)   
+[demo -- resizing canvas to have browser size](https://github.com/samheckle/icm-fall-2023/blob/main/demo-resize-canvas/sketch.js)  
+[demo -- modifying video data](https://github.com/samheckle/icm-fall-2023/blob/main/demo-video-files/sketch.js)  
+[demo -- ml5 posenet](https://github.com/samheckle/icm-fall-2023/blob/main/demo-posenet/sketch.js)  
+ 
+---
+**links we talked about**   
+[github desktop](https://desktop.github.com/)
+[posenet documentation](https://learn.ml5js.org/#/reference/posenet)
+ 
+---
+**do**:
+1. DUE 11/9:  
+  * Work in pairs. 
+  * Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image.
+  * Describe in 1-3 keywords how your image feels different from the source image. 
+  * Create a blog post documenting your work.
+  * Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
+
+---
