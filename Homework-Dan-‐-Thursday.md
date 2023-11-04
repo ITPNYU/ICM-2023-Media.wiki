@@ -19,18 +19,18 @@
 
 ### ml5.js
 
-- [ml5.js "next generation" in progress documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
-- [ml5.js "next generation" in progress website](https://ml5js.github.io/ml5-website-v02-docsify/#/)
-- [ml5.js "next generation" repo](https://github.com/ml5js/ml5-next-gen)
+- 📝 [ml5.js "next generation" in progress documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
+- 🚧 [ml5.js "next generation" in progress website](https://ml5js.github.io/ml5-website-v02-docsify/#/)
+- 💻 [ml5.js "next generation" repo](https://github.com/ml5js/ml5-next-gen)
 
 ### Additional Reading and Resources
 
-- Andrey Kurenkov's ['Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/a-brief-history-of-neural-nets-and-deep-learning/)
+- 📜 Andrey Kurenkov's ['Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/a-brief-history-of-neural-nets-and-deep-learning/)
 - 🚂 [What is a Convolution](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/8-convolutional-neural-network/2-architecture-of-cnn) (in the context of a "convolutional" neural network)
 - 🎥 [Kyle McDonald - Weird Intelligence](https://vimeo.com/304110435)
-- [Emoji Scavenger Hunt](https://emojiscavengerhunt.withgoogle.com/)
-- [ImageNet: The Data That Transformed AI Research—and Possibly the World](https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world/) by Dave Gershgorn (Note: Fei-Fei Li is no longer at Google; she is currently Co-Director of the Stanford Human-Centered AI Institute)
-- [ImageNet Database](https://www.image-net.org/)
+- 🔎 [Emoji Scavenger Hunt](https://emojiscavengerhunt.withgoogle.com/)
+- 📖 [ImageNet: The Data That Transformed AI Research—and Possibly the World](https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world/) by Dave Gershgorn (Note: Fei-Fei Li is no longer at Google; she is currently Co-Director of the Stanford Human-Centered AI Institute)
+- 🖼 [ImageNet Database](https://www.image-net.org/)
 
 ### Code Examples
 
@@ -47,7 +47,7 @@
 
 > Magritte’s assumption was almost diametrically opposed: that images in and of themselves have, at best, a very unstable relationship to the things seem to represent, one that can be sculpted by whoever has the power to say what a particular image means. For Magritte, the meaning of images is relational, open to contestation. At first blush, Magritte’s painting might seem like a simple semiotic stunt, but the underlying dynamic Magritte underlines in the painting points to a much broader politics of representation and self-representation.
 
-2. Train your own image classifer with Teachable Machine.
+2. Train your own image classifer with Teachable Machine. What works well? What fails? Experiment with different outputs and modes of interaction using the predicted labels.
 
 3. Document your work in a blog post: include visual documentation such as a recorded screen capture / video / GIFs of training the model and working in p5.
 
@@ -104,9 +104,6 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 - Parth -- [blog](https://www.notion.so/parthawe/Week-1-Pixels-e0cb289dcebe4f8d9a77d17a2b02894c?pvs=4), [sketch](https://editor.p5js.org/Parthawe/sketches/VUddTRT07)
 - Sangyu -- [blog](https://www.notion.so/sangyu-chen/Week1-abc7d4e1aa40484caa6f54f689008fb7), [sketch](https://editor.p5js.org/sangyu/sketches/NnplyPrpvd)
 - Lejing -- [blog](https://lejingqiu.notion.site/Week-8-pixels-ab84a28d7953440699f9156a25d03dfe?pvs=4), [sketch](https://editor.p5js.org/lqiuuu/sketches/vNSnUuB-S)
-- Michal -- [Blog](https://www.notion.so/michalshoshan/Week-08-YAY-eb556340f1b84849bdeb8771b04eedc7),  [sketch, use your lighter to draw](https://editor.p5js.org/mbs9316/full/tmdvGIODe)
-- Georgia -- [Blog](https://georgiachen.notion.site/ICM-MEDIA-Week1-ca08ecff824f4c4497922a9da3d86027?pvs=4),  [sketch](https://editor.p5js.org/georgiachen/full/RZ8oHIEA9)
+- Michal -- [Blog](https://www.notion.so/michalshoshan/Week-08-YAY-eb556340f1b84849bdeb8771b04eedc7), [sketch, use your lighter to draw](https://editor.p5js.org/mbs9316/full/tmdvGIODe)
+- Georgia -- [Blog](https://georgiachen.notion.site/ICM-MEDIA-Week1-ca08ecff824f4c4497922a9da3d86027?pvs=4), [sketch](https://editor.p5js.org/georgiachen/full/RZ8oHIEA9)
 - Wallis -- [Blog](), [slit-scan capture](https://editor.p5js.org/wcm9947/full/FYBhUP5bx), [slit-scan capture RGB (fail)](https://editor.p5js.org/wcm9947/full/wjfF55g2O)
-
-
-

@@ -19,18 +19,18 @@
 
 ### ml5.js
 
-- [ml5.js "next generation" in progress documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
-- [ml5.js "next generation" in progress website](https://ml5js.github.io/ml5-website-v02-docsify/#/)
-- [ml5.js "next generation" repo](https://github.com/ml5js/ml5-next-gen)
+- 📝 [ml5.js "next generation" in progress documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
+- 🚧 [ml5.js "next generation" in progress website](https://ml5js.github.io/ml5-website-v02-docsify/#/)
+- 💻 [ml5.js "next generation" repo](https://github.com/ml5js/ml5-next-gen)
 
 ### Additional Reading and Resources
 
-- Andrey Kurenkov's ['Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/a-brief-history-of-neural-nets-and-deep-learning/)
+- 📜 Andrey Kurenkov's ['Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/a-brief-history-of-neural-nets-and-deep-learning/)
 - 🚂 [What is a Convolution](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/8-convolutional-neural-network/2-architecture-of-cnn) (in the context of a "convolutional" neural network)
 - 🎥 [Kyle McDonald - Weird Intelligence](https://vimeo.com/304110435)
-- [Emoji Scavenger Hunt](https://emojiscavengerhunt.withgoogle.com/)
-- [ImageNet: The Data That Transformed AI Research—and Possibly the World](https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world/) by Dave Gershgorn (Note: Fei-Fei Li is no longer at Google; she is currently Co-Director of the Stanford Human-Centered AI Institute)
-- [ImageNet Database](https://www.image-net.org/)
+- 🔎 [Emoji Scavenger Hunt](https://emojiscavengerhunt.withgoogle.com/)
+- 📖 [ImageNet: The Data That Transformed AI Research—and Possibly the World](https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world/) by Dave Gershgorn (Note: Fei-Fei Li is no longer at Google; she is currently Co-Director of the Stanford Human-Centered AI Institute)
+- 🖼 [ImageNet Database](https://www.image-net.org/)
 
 ### Code Examples
 
@@ -47,7 +47,7 @@
 
 > Magritte’s assumption was almost diametrically opposed: that images in and of themselves have, at best, a very unstable relationship to the things seem to represent, one that can be sculpted by whoever has the power to say what a particular image means. For Magritte, the meaning of images is relational, open to contestation. At first blush, Magritte’s painting might seem like a simple semiotic stunt, but the underlying dynamic Magritte underlines in the painting points to a much broader politics of representation and self-representation.
 
-2. Train your own image classifer with Teachable Machine.
+2. Train your own image classifer with Teachable Machine. What works well? What fails? Experiment with different outputs and modes of interaction using the predicted labels.
 
 3. Document your work in a blog post: include visual documentation such as a recorded screen capture / video / GIFs of training the model and working in p5.
 
