@@ -36,6 +36,8 @@
 
 - 💻 [Teachable Machine Template](https://editor.p5js.org/icm/sketches/7dNeDiYf3) (with mirrored video)
 - 💻 [ml5.js "next generation" examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE)
+- 💻 [in class motion detection](https://editor.p5js.org/icm/sketches/ZuGfhMcSK)
+- 💻 [in class sloth image processing](https://editor.p5js.org/icm/sketches/54v6OuphW)
 
 ### Assignment
 
