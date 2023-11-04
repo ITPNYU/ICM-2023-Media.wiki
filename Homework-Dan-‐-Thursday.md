@@ -36,6 +36,8 @@
 
 - 💻 [Teachable Machine Template](https://editor.p5js.org/icm/sketches/7dNeDiYf3) (with mirrored video)
 - 💻 [ml5.js "next generation" examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE)
+- 🦥 [sloth image processing](https://editor.p5js.org/icm/sketches/1uqsFzicA)
+- 🎨 [random walk painter](https://editor.p5js.org/icm/sketches/Y-dOFZGlH)
 
 ### Assignment
 
