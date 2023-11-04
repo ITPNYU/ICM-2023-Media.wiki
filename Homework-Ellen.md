@@ -256,7 +256,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
       - [Handpose single image](https://editor.p5js.org/ml5/sketches/8VK_l3XwE)
     - Facemesh [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md#ml5facemesh)
       - [Facemesh parts](https://editor.p5js.org/ml5/sketches/9y9W7eAee)
-      - [Facemesh keypoints](https://editor.p5js.org/ml5/sketches/QGH3dwJ1A)
+      - [Facemesh keypoints](https://editor.p5js.org/ml5/sketches/lCurUW1TT)
 - Work locally with Visual Studio Code (VS Code)
   - All uploaded media files to the p5 web editor, must be < 5MB
   - For working with media files that are > 5MB, use a local text editor. There
