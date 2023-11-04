@@ -12,7 +12,8 @@
 - [About Our
   Course](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#about-our-course)
 - [Week 8 • Oct 31 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen#week-8--oct-31--images-pixels-color)
-- Week 9 • Nov 7 • Video and Body Point Estimation
+- [Week 9 • Nov 7 • Video and Body Point
+  Estimation](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-9--nov-7--video-and-body-point-estimation)
 - Week 10 • Nov 14 • Sound
 - Week 11 • Nov 21 • Some Text, Mostly Data
 - Week 12 • Nov 28 • Final Project Proposals
@@ -95,6 +96,11 @@ A big part of learning at ITP is learning from each other. Share your work and i
     [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) or your
     own?
 - p5 examples
+  - Rotating shapes demo series
+     - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
+     - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
+     - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+     - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
   - [All the ways to create
     images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
   - [Getting started with image
@@ -114,8 +120,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
     color](https://editor.p5js.org/enickles/sketches/vOAIJ5XyT)
   - [Pixelated image using pixel array - just get pixel
     color](https://editor.p5js.org/enickles/sketches/wz1nTGnbJ)
-  - [Pixelated image with
-    `get()`](https://editor.p5js.org/enickles/sketches/iCth9EfTi)
   - Color (if we have time)
     - [Color functions](https://editor.p5js.org/enickles/sketches/ndi2_RD4_)
     - [Walking color space with HSB and
@@ -126,6 +130,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
       color](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 - Related projects
   - [gämma by p1xelfool](https://feralfile.com/exhibitions/gamma-mev)
+  - [Kim Asendorf](https://teh.kim/)
   - [Joiri Minaya’s
     #dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch)
   - [Photomontage by Sohei
@@ -196,3 +201,148 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
     on video photo booths, pixel mirrors, painting with pixels, and slit-scan
     video ~1hr 20min
+
+## Week 9 • Nov 7 • Video and Body Point Estimation
+
+### In class
+
+- Share our homework
+- Video files
+- Working locally with VS Code
+- Webcam
+- Body point estimation with the next-generation ml5.js library using Bodypose,
+  Facemesh, and Handpose
+- Related projects
+
+### Examples
+
+- Syllabus resources
+  - [Pixels as
+    data](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
+  - [Manipulating pixel
+    data](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
+- Media resources
+  - [Supported media type and
+    formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+  - [Videvo](https://www.videvo.net) | [Videezy](https://www.videezy.com/) or
+    your own
+  - Option to downsize video files:
+    [VLC](https://www.videolan.org/vlc/index.html) (free) > File > Convert /
+    Stream > Customize > Video codec
+  - [p5.MediaElement methods](https://p5js.org/reference/#/p5.MediaElement)
+    (.play(), .stop(), .onended(), and more!)
+- p5 examples
+  - Video
+    - [Video file basics](https://editor.p5js.org/enickles/sketches/vptnBIR3j)
+    - [Video pixel regions with `get()` and `copy()`](https://editor.p5js.org/enickles/sketches/va5ljjMst)
+    - [Pixelated video](https://editor.p5js.org/enickles/sketches/EdDGH84Sa)
+  - Webcam
+    - [Webcam basics](https://editor.p5js.org/enickles/sketches/vcAbiwYyI)
+    - [Webcam rotate](https://editor.p5js.org/enickles/sketches/VHa5vPDij)
+    - [Webcam rainbow grid](https://editor.p5js.org/enickles/sketches/Bmbu_PyxD)
+    - [Webcam pixel array](https://editor.p5js.org/enickles/sketches/Jslub40qE)
+  - ml5.js (ml5) library next-generation
+    - Bodypose [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md#ml5bodypose)
+      - [Bodypose basics (with MoveNet)](https://editor.p5js.org/enickles/sketches/iE6PPZcCp)
+      - [Bodypose (with MoveNet) draw with part](https://editor.p5js.org/enickles/sketches/99CKDaC_m)
+      - [Bodypose Movenet keypoints](https://editor.p5js.org/ml5/sketches/c8sl_hGmN)
+      - [Bodypose Blazepose keypoints](https://editor.p5js.org/ml5/sketches/OukJYAJAb)
+    - Handpose [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md#ml5handpose)
+      - [Handpose parts](https://editor.p5js.org/ml5/sketches/DNbSiIYKB)
+      - [Handpose keypoints](https://editor.p5js.org/ml5/sketches/QGH3dwJ1A)
+      - [Handpose start-stop
+        detecting](https://editor.p5js.org/ml5/sketches/W9vFFT5RM) (this method
+        is also available for Bodypose and Facemesh)
+      - [Handpose single image](https://editor.p5js.org/ml5/sketches/8VK_l3XwE)
+    - Facemesh [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md#ml5facemesh)
+      - [Facemesh parts](https://editor.p5js.org/ml5/sketches/9y9W7eAee)
+      - [Facemesh keypoints](https://editor.p5js.org/ml5/sketches/QGH3dwJ1A)
+- Work locally with Visual Studio Code (VS Code)
+  - All uploaded media files to the p5 web editor, must be < 5MB
+  - For working with media files that are > 5MB, use a local text editor. There
+    are many options! VS Code provides several p5 add-ons to get started
+    quickly.
+  - PART 1: Set up VS Code
+    1. Download and install [VS Code](https://code.visualstudio.com/download)
+       (not the full Visual Studio suite)
+    2. Once installed, click on the Extensions icon from the left sidebar menu
+       and search for: p5.vscode by Sam Lavigne
+  - PART 2: Create a p5 project
+    1. Open the Command Palette (with command-shift-p on Mac, or ctrl-shift-p on
+       Windows) and then start typing and select "Create p5.js Project".
+    2. Select “New Folder” to create a folder in which to put your project’s
+       files, and then click, “Open”
+    3. Drag your media files into your new project folder.
+    4. Start coding on the sketch.js file. Make sure to save as you go!
+    5. Click "Go Live" in the bottom status bar to open your sketch in a
+       browser. If you don’t see “Go Live”, click on the port number (something
+       like Port : 5500) to dispose of the local server on your computer, and
+       then start a new one by clicking “Go Live”. A browser window should open
+       with your project.
+    6. Return to VS Code to change code. Save the file before reloading the
+       browser window to see the updates.
+    7. Open your browser’s Console to see any error messages:
+        - Chrome: View > Developer > JavaScript Console
+        - Firefox: Tools > Browser Tools > Web Developer Tools > “Console” tab
+- Related projects
+  - [MAXforum: Art Of Movement
+    Mapping](https://www.youtube.com/watch?v=hqDnna6dqFY): Artist/Programmer Lisa Jamhoury, Artist/Technologist Mimi Yin, and Neurobiologist Dr. Ryan York discuss the creative constraints and possibilities of working with AI and movement mapping on humans (and other organisms!)
+  - [Doppelgänger by NUUM Collective](https://nuum.co/project/doppelganger)
+  - [Online Live Performance (OLP) by Yuguang Zhang and Nuntinee
+    Tansrisakul](https://www.ygzhang.com/online-live-performance.html)
+  - [Coding Train Videos on video photo booths, pixel mirrors, painting with
+    pixels, and slit-scan
+    video](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+  - [p5VideoKit - a dashboard for mixing video in the browser by John Henry
+    Thompson](https://github.com/jht1493/p5VideoKit)
+  - [Flickering Existence by Liu
+    Chang](http://www.liuchang.work/#/flickering-existence/)
+  - [Interactive Art Works by Danny Rozin](http://www.smoothware.com/danny/)
+  - [Más Que la Cara by Zach
+    Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0)
+  - [Aspire Mirror by Joy
+    Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
+  - [Maya Man PoseNet
+    Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/)
+  - [Text Rain by Romy Achituv & Camille
+    Utterback](http://camilleutterback.com/projects/text-rain/)
+  - [Body, Movement, Language: AI Sketches With Bill T.
+    Jones](https://experiments.withgoogle.com/billtjonesai)
+  - [Pose estimation examples listed on
+    TensorFlow.org](https://www.tensorflow.org/lite/examples/pose_estimation/overview#further_reading_and_resources)
+    (scroll down)
+  - [Charlie Gerard Qua*run*tine](https://charliegerard.dev/project/quaruntine)
+    and [Beat pose](https://charliegerard.dev/project/beat-pose/)
+  - [Vibert Thio ITP Web Olympic](https://vibertthio.com/web-olympic/)
+  - [Richard Yee Touch Type: Interactive
+    Typography](https://experiments.withgoogle.com/touch-type)
+  - [Casher's Drawing with
+    Body](http://cmuems.com/2018/60212f/casher/10/12/casher-body/)
+  - [Finger Talk by Chelsi Cocking, Lingdong Huang, and Zach
+    Lieberman](https://www.media.mit.edu/projects/finger-talk/overview/)
+  - [AI ‘Emotion Recognition’ can’t be Trusted by James
+    Vincent](https://www.theverge.com/2019/7/25/8929793/emotion-recognition-analysis-ai-machine-learning-facial-expression-review)
+
+### Assignment due the night before our next class
+
+- No worksheet this week!
+- CREATE • BODY
+  - The idea this week is to center an experience around the body--yours,
+    someone else's, or a specific audience. Choose the tools and techniques that
+    make the most sense for the concept, keeping in mind that body point
+    estimation extends choices for interactive design beyond the mouse and
+    keyboard, which prioritize the hands and fingers for communication and
+    expression in a very specific way. Some questions to start brainstorming:
+    - What are the private, public, and performative aspects of bodies?
+    - How are bodies imagined, idealized, reflected, altered?
+    - What is the personal and cultural significance of masks for ritual, to
+      explore identity, hide, entertain, frighten...
+    - In what ways can you use the body for expressive input? Consider choices
+      for the part(s), position, direction of movement, and
+      [speed](https://editor.p5js.org/enickles/sketches/XEZs-YF-X).
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+- WATCH • [Coding Train Videos 17.1 - 17.3, 17.5 -
+  17.8](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+  on sound
+  ([code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound))
+  ~90min

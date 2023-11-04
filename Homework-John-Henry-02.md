@@ -18,21 +18,21 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 
 - [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
 
-## Sketches from class
-
-[Sketches from class](https://editor.p5js.org/jht1493/sketches)
-
 ## Homework Form
 
-Submit all assignments using [our homework form]()
+Submit all assignments using [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6)
 
 All assignments are **due the night before class**
 
-### [Homework Form (Responses)]()
+#### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1T567if91PIIxVmeHtL-UzmGpTTt1H-OSbQqns8L0c5g/edit?resourcekey#gid=369072653)
+
+## Sketches from class
+
+[Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
 
 ## Weeks 1 - 7 Code
 
-- [ICM-2022-Code](https://github.com/ITPNYU/ICM-2023-Code)
+- [ICM-2023-Code](https://github.com/ITPNYU/ICM-2023-Code)
 
 - [Homework Weeks 1 - 7](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-John-Henry-02)
 
@@ -42,39 +42,65 @@ All assignments are **due the night before class**
 
 **Resources:**
 
-- [Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
+- [Week 8 syllabus - Pixels as Data](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
 
 - [Week 8 sketches for videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 
-### [Week 8 Slides]()
+  - [11.3: The Pixel Array Slider](https://editor.p5js.org/jht1493/sketches/UQSjHZYJL)
+
+### [Week 8 Slides](https://docs.google.com/presentation/d/1Z6L6OkP2lu3TZI8dH9xuCMhvj0Mkqa2oMI7DzpaYO08/edit#slide=id.p)
+
+### Demos
+
+- [p5VideoKit live-tile-3x6-face-mesh](https://jht1493.net/p5VideoKit/demo/index.html?u=7&d=settings/live-tile-3x6-face-mesh.json)
+  - designed for mobile and big screen
+- [pixel-scope](https://editor.p5js.org/jht9629-nyu/sketches/_0fWGg7ni)
+  - designed for mobile
+- [images puzzle](https://editor.p5js.org/jht9629-nyu/sketches/H4XTYK58S)
+  - solve the image puzzle by clicking to swap bands
+  - designed for mobile
+- [mo-pixel-grid](https://editor.p5js.org/jht9629-nyu/sketches/7Wjlo3pPU)
+  - will be linked up to firebase backend
+  - designed for mobile
+
+### RESOURCES FROM CLASS:
+
+- images in p5
+  - [All the ways to work with images - sketches ](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
+  - [All the ways to create images - doc](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
+- [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
+- [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
+- [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
+- [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/ZsjXSIVi0)
 
 ### Assignment due the night before our next class:
 
-- Complete the Practice questions [in this Week 8 Exercises document]()
+- Complete the Practice questions [in this Week 8 Exercises document](https://docs.google.com/document/d/1VO386DnY23jJ-iHe4ancr_OBcLaEcAkM/edit)
+
+  - start in class
 
 - CREATE • Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
 
-- Submit links to post and sketches [in this form]().
+  - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
 
-### (after exercises) Watch video tutorials
+### Watch video tutorials
 
 - READ • Allison Parrish's [Working with video](https://creative-coding.decontextualize.com/video/)
 
 - WATCH
 
-  - [Video 11.1 capturing your webcam ](https://www.youtube.com/watch?v=bkGf4fEHKak&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=1) ~10 min
-  - [Video 11.3 11.3: The Pixel Array - p5.js Tutorial](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=3)
+  - [Video 11.1 capturing your webcam ](https://thecodingtrain.com/tracks/pixels/pixels/createCapture) ~10 min
+  - [Video 11.3 The Pixel Array - p5.js Tutorial](https://thecodingtrain.com/tracks/pixels/more-p5/pixel-array)
   - [Video 0.1 Beginner's Guide to Machine Learning with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
   - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-posenet/1-finding-keypoints) ~15min
 
 - WATCH OPTIONAL:
 
-  - [Video 11.2 video photobooths](https://www.youtube.com/watch?v=oLiaUEKsRws&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=2)
-  - [Video 11.4 Brightness Mirror](https://www.youtube.com/watch?v=rNqaw8LT2ZU&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4)
-  - [Video 11.5 Checkbox Mirror](https://www.youtube.com/watch?v=m1G6WBvrOBE&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=5)
-  - [Video 11.6 Painting with Pixels](https://www.youtube.com/watch?v=0V3uYA1hafk&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=6)
-  - [Video 11.7 slit-scan video](https://www.youtube.com/watch?v=YqVbuMPIRwY&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=7)
-  - [Video 11.8: Video Effects with Seriously.js](https://www.youtube.com/watch?v=jdKep6jo7b0&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=8)
+  - [Video 11.2 video photobooths](https://thecodingtrain.com/tracks/pixels/pixels/video-photobooth)
+  - [Video 11.4 Brightness Mirror](https://thecodingtrain.com/tracks/pixels/pixels/brightness-mirror)
+  - [Video 11.5 Checkbox Mirror](https://thecodingtrain.com/tracks/pixels/pixels/checkbox-mirror)
+  - [Video 11.6 Painting with Pixels](https://thecodingtrain.com/tracks/pixels/pixels/painting-with-pixels)
+  - [Video 11.7 slit-scan video](https://thecodingtrain.com/tracks/pixels/pixels/slit-scan)
+  <!-- - [Video 11.8: Video Effects with Seriously.js](https://www.youtube.com/watch?v=jdKep6jo7b0&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=8) -->
 
 ---
-
