@@ -107,11 +107,9 @@ All assignments are **due the night before class**
 
 ## Week 9 Video
 
-**Resources:**
+### [Week 9 Slides](https://docs.google.com/presentation/d/1Lume_ezJ3xRITdK1T_MaXh3KaGAFaOnrMbh8Dc_GCKs/edit#slide=id.p)
 
-- DOM
-
-  - [3.5 circleX a_len ui slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
+### Resources
 
 - week 8:
 
@@ -129,7 +127,16 @@ All assignments are **due the night before class**
   - [Video 0.1 Beginner's Guide to Machine Learning with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
   - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-posenet/1-finding-keypoints) ~15min
 
-### [Week 9 Slides](https://docs.google.com/presentation/d/1Lume_ezJ3xRITdK1T_MaXh3KaGAFaOnrMbh8Dc_GCKs/edit#slide=id.p)
+### Class Exercise
+
+- composing and re-mixing algorithms
+
+- DOM Kit
+  - [3.5 DOM Kit slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
+- pixel algorithms
+  - [11.3 The Pixel Array](https://editor.p5js.org/jht9629-nyu/sketches/a0HDzoroq)
+  - [11.4 Brightness Mirror](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)
+  - [11.6 Painting with Pixels](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)
 
 ### Assignment due the night before our next class:
 
