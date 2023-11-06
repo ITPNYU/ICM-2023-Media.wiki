@@ -126,6 +126,7 @@ All assignments are **due the night before class**
 - machine learning algorithms:
   - [Video 0.1 Beginner's Guide to Machine Learning with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
   - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-posenet/1-finding-keypoints) ~15min
+  - [learn.ml5js.org posenet](https://learn.ml5js.org/#/reference/posenet)
 
 ### Class Exercise
 
