@@ -109,6 +109,10 @@ All assignments are **due the night before class**
 
 **Resources:**
 
+- DOM
+
+  - [3.5 circleX a_len ui slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
+
 - week 8:
 
   - [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
