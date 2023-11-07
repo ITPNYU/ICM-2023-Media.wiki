@@ -19,8 +19,12 @@
       - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 * READ AND WATCH:
-   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
-      * While you watch, extract the parameters of a pop hit. What are the key ingredients?
+   * [Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
+      * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
+      * [Pitch, rhythm and timbre.](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1940s)
+      * [Is rhythm different across cultures?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2335s)
+      * [Comparing musical predictions across cultures](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2700s)
+      * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
    * [The Complete Guide to Spotify's Algorithm](https://www.music-tomorrow.com/blog/how-spotify-recommendation-system-works-a-complete-guide-2022)
    * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
    * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
