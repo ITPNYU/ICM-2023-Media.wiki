@@ -338,7 +338,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - What is the personal and cultural significance of masks for ritual, to
       explore identity, hide, entertain, frighten...
     - In what ways can you use the body for expressive input? Consider choices
-      for the part(s), position, direction of movement, and
+      for the part(s), position, distance between parts, direction of movement, and
       [speed](https://editor.p5js.org/enickles/sketches/XEZs-YF-X).
   - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH • [Coding Train Videos 17.1 - 17.3, 17.5 -
