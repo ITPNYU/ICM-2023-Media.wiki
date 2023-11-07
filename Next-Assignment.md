@@ -24,6 +24,7 @@
       * [Pitch, rhythm and timbre.](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1940s)
       * [Is rhythm different across cultures?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2335s)
       * [Comparing musical predictions across cultures](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2700s)
+      * [Bobby McFerrin demonstrates the power of the pentatonic](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3534s)
       * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
    * [The Complete Guide to Spotify's Algorithm](https://www.music-tomorrow.com/blog/how-spotify-recommendation-system-works-a-complete-guide-2022)
    * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
