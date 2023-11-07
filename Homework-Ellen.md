@@ -232,6 +232,12 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - [p5.MediaElement methods](https://p5js.org/reference/#/p5.MediaElement)
     (.play(), .stop(), .onended(), and more!)
 - p5 examples
+  - Timing events
+    - [timing events with `second()`](https://editor.p5js.org/enickles/sketches/1SJ1YeeEK)
+    - [timing events with `millis()`](https://editor.p5js.org/enickles/sketches/MBgdwrdPB)
+    - [timing events with `setInterval()`](https://editor.p5js.org/enickles/sketches/ZbCusCZtN)
+    - [timing events with `setTimeout()`](https://editor.p5js.org/enickles/sketches/oV2VImKje)
+    - [timing events with frameCount and modulo operation](https://editor.p5js.org/enickles/sketches/M4T5Bc3ms)
   - Video
     - [Video file basics](https://editor.p5js.org/enickles/sketches/vptnBIR3j)
     - [Video pixel regions with `get()` and `copy()`](https://editor.p5js.org/enickles/sketches/va5ljjMst)
