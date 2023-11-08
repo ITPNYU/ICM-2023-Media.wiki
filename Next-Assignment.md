@@ -28,11 +28,10 @@
       * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
    * [The Complete Guide to Spotify's Algorithm](https://www.music-tomorrow.com/blog/how-spotify-recommendation-system-works-a-complete-guide-2022)
    * Reflection: Come to class prepared to talk about: What characteristics of music are they talking about in the Notes and Neurons panel? What characteristics of music are the algorithms in Spotify most concerned about?
-   * Short Videos and Articles:
-      * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
-      * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * Short videos and articles:
       * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
-   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+      * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+      * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
 
 ***
 
