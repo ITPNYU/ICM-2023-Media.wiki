@@ -62,7 +62,7 @@
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekEight), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
 - Baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/2VppmwCjV)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4) [blog](https://rubyqianru.cargo.site/Machine-Learning)
-- Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/)
+- Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/) -- [Will update sketch later]
 - Henrique -- [blog](https://henriquestockler.notion.site/Machine-Learning-fe33e7a207084bdfafb54742c49f32ed?pvs=4), [sketch](https://editor.p5js.org/hb2772/sketches/GJunH04D9)
 - AstroBoi -- [Blog](https://www.astroleeart.com/post/9-0-icm)
 - LovelyA72 -- [sketch](https://editor.p5js.org/LovelyA72/sketches/C7bVXQUUj)
