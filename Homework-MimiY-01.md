@@ -29,7 +29,7 @@
 
 #### Homework Links
    * Josh and Yidan--  [wait what](https://editor.p5js.org/joshwaitwhat/full/HXWedVBPW)
-   * Tamanna, Chien, Cassidy -- [Scanning] (https://editor.p5js.org/TammyJain1998/full/5xnUvKNyw)
+   * Tamanna, Chien, Cassidy -- [Scanning](https://editor.p5js.org/TammyJain1998/full/5xnUvKNyw)
 
 ***
 
