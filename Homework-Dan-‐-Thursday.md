@@ -58,6 +58,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- AstroBoi -- [BLog](https://www.astroleeart.com/post/9-0-icm)
 
 ## Week 1: Pixels
 
