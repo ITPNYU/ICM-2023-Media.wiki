@@ -62,6 +62,7 @@
 Angel -- [blog](https://angelwong.notion.site/Week-2-Fish-game-7658b81fd7d54d0eb9c77884808e871d?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/pBTjwIpCg)
 
 Matthew -- [blog](), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
+
 Baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/QkKGqLi3L)
 
 ## Week 1: Pixels
