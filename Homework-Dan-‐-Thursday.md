@@ -58,7 +58,6 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
-- AstroBoi -- [Blog](https://www.astroleeart.com/post/9-0-icm)
 - Sofia -- [Blog](https://buymecheesecake.notion.site/Week-8-d742c14d82a4464ea127ac5667fd7b98?pvs=4)
 
 ## Week 1: Pixels
