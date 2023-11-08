@@ -64,6 +64,7 @@
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4) [blog](https://rubyqianru.cargo.site/Machine-Learning)
 - Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/)
 - Henrique -- [blog](https://henriquestockler.notion.site/Machine-Learning-fe33e7a207084bdfafb54742c49f32ed?pvs=4), [sketch](https://editor.p5js.org/hb2772/sketches/GJunH04D9)
+- AstroBoi -- [Blog](https://www.astroleeart.com/post/9-0-icm)
 
 
 
