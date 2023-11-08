@@ -31,7 +31,7 @@
    * Josh and Yidan--  [wait what](https://editor.p5js.org/joshwaitwhat/full/HXWedVBPW)
    * Tamanna, Chienn, Cassidy -- [Scanning](https://editor.p5js.org/TammyJain1998/full/5xnUvKNyw)
    * Sahal, Octavio -- [Week 9](https://s-ahal.notion.site/Week-9-8f6beb92e63747c881ec17759b2d87da?pvs=4), [another noise](https://editor.p5js.org/s-ahal/sketches/Xx4yWReVd)
-   * Xinyu,Shohnigor-- [Week 8-9 blog post](https://s-ahal.notion.site/Week-9-8f6beb92e63747c881ec17759b2d87da?pvs=4), [Memory](https://editor.p5js.org/Shohnigor/full/qQ20ZR8ge)
+   * Xinyu,Shohnigor-- [Week 8-9 blog post](https://lacy-lung-69c.notion.site/8-9-week-blog-post-7d485701ff8645b49cb454e7588c98d2?pvs=4), [Memory](https://editor.p5js.org/Shohnigor/full/qQ20ZR8ge)
 
 ***
 
