@@ -30,6 +30,7 @@
 #### Homework Links
    * Josh and Yidan--  [wait what](https://editor.p5js.org/joshwaitwhat/full/HXWedVBPW)
    * Tamanna, Chienn, Cassidy -- [Scanning](https://editor.p5js.org/TammyJain1998/full/5xnUvKNyw)
+   * Sahal, Octavio -- [Week 9](https://s-ahal.notion.site/Week-9-8f6beb92e63747c881ec17759b2d87da?pvs=4), [another noise](https://editor.p5js.org/s-ahal/sketches/Xx4yWReVd)
 
 ***
 
