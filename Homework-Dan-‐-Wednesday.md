@@ -59,6 +59,8 @@
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 
+Angel -- [blog](https://angelwong.notion.site/Week-2-Fish-game-7658b81fd7d54d0eb9c77884808e871d?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/pBTjwIpCg)
+
 ## Week 1: Pixels
 
 ### Resources from class
