@@ -28,7 +28,7 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Josh and Yidan--  [wait what](https://editor.p5js.org/joshwaitwhat/full/HXWedVBPW)
 
 ***
 
