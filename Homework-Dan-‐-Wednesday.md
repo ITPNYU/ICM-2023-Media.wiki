@@ -105,3 +105,4 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekSeven), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/xc0KwUhpE)
 - Alan -- [Blog](https://itp.alan.ooo/week-1-rainbow-painting/), [Rainbow Painting](https://editor.p5js.org/alanvww/sketches/S1weMm-2D)
 - LovelyA72 [Pixels](https://icm.kmoene.com/p/113254-0600)
+- Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4)
