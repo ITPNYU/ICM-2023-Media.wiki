@@ -62,6 +62,12 @@
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekEight), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
 - Baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/QkKGqLi3L)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4)
+- Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/)
+
+
+
+
+
 
 ## Week 1: Pixels
 
