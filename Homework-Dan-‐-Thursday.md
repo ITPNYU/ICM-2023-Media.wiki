@@ -64,6 +64,7 @@
 - Fay -- [Musical Instrument](https://editor.p5js.org/Faycx/sketches/b_iy5rIPn)
 - Lejing -- [blog](https://lejingqiu.notion.site/Week-9-machine-learning-d1f95092dcec425883b93e38df4c0742?pvs=4)
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Media-Machine-Learning-eb097b0f0ac841b3bc3d3b2324672cf4?pvs=4)
+- Fiona [blog / still pixel](https://www.notion.so/fionawshuxuan/Weekly-Media-live-camera-0771f923906748b097d79d4966107a00)
 
 ## Week 1: Pixels
 
