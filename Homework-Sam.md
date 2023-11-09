@@ -58,7 +58,7 @@ _other html/css resources if you are curious_
 # Week 9
 
 **resources from class**:   
-[class 9 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md)   
+[class 9 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)   
 [demo -- resizing canvas to have browser size](https://github.com/samheckle/icm-fall-2023/blob/main/demo-resize-canvas/sketch.js)  
 [demo -- modifying video data](https://github.com/samheckle/icm-fall-2023/blob/main/demo-video-files/sketch.js)  
 [demo -- ml5 posenet](https://github.com/samheckle/icm-fall-2023/blob/main/demo-posenet/sketch.js)  
@@ -78,3 +78,23 @@ _other html/css resources if you are curious_
   * Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/02_pixels.md)
 
 ---
+
+
+# Week 10
+
+**resources from class**:   
+[class 10 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)   
+ 
+---
+**links we talked about**   
+
+ 
+---
+**do**:
+1. DUE 11/16:  
+  * [Complete this worksheet](https://docs.google.com/document/d/1py88iNhrJcjmCq23hMD6sWiKaobFFk2A/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true).
+  * Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
+      * What parameters of sound are you working with? Texture, rhythm, melody, something else?
+      * Prepare 2-5 words to describe the sound as it progresses over the 60s.
+      * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+      * Email me by EOD (ie 5pm) people you _don't_ want to work with and I will randomly assign at 5.30pm. 
