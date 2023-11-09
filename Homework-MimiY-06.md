@@ -30,7 +30,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Elaine & Penny -- [Elaine and Penny : image and color](https://editor.p5js.org/pk2785/full/TKjEECcbx) --,-- [Inspiration open in Figma](https://www.figma.com/file/cEXH4JluMfL3Jnk0AHC58S/ICM?type=design&node-id=94%3A30&mode=design&t=susE1DJ7mXhch5kA-1)
-   * Caakyire and Lucy -- [Blog- Pixelation and Color Transition](https://caakyire.nationtonstudios.com/pixelation-and-color-transition), [Week 8 Manipulate](https://editor.p5js.org/caakyire/full/J4PuuHTu_) [Blog](https://lucy-kira.notion.site/Video-Manipulation-in-Pixel-Level-4e42b4f0406a4cdc98f91e7ccf9e2b6a)
+   * Caakyire and Lucy -- [Blog- Pixelation and Color Transition](https://caakyire.nationtonstudios.com/pixelation-and-color-transition), [Week 8 Manipulate](https://editor.p5js.org/caakyire/full/J4PuuHTu_),[Blog](https://lucy-kira.notion.site/Video-Manipulation-in-Pixel-Level-4e42b4f0406a4cdc98f91e7ccf9e2b6a)
   
 ***
 
