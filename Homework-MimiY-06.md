@@ -30,6 +30,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Elaine & Penny -- [Elaine and Penny : image and color](https://editor.p5js.org/pk2785/full/TKjEECcbx)
+   * Caakyire and Lucy -- [Pixelation and Color Transition](https://caakyire.nationtonstudios.com/pixelation-and-color-transition), [Week 8 Manipulate](https://editor.p5js.org/caakyire/full/J4PuuHTu_)
 
 ***
 
