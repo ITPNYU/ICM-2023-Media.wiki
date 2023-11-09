@@ -32,6 +32,7 @@
    * Elaine & Penny -- [Elaine and Penny : image and color](https://editor.p5js.org/pk2785/full/TKjEECcbx) --,-- [Inspiration open in Figma](https://www.figma.com/file/cEXH4JluMfL3Jnk0AHC58S/ICM?type=design&node-id=94%3A30&mode=design&t=susE1DJ7mXhch5kA-1)
    * Caakyire and Lucy -- [Blog- Pixelation and Color Transition](https://caakyire.nationtonstudios.com/pixelation-and-color-transition), [Week 8 Manipulate](https://editor.p5js.org/caakyire/full/J4PuuHTu_),[Blog](https://lucy-kira.notion.site/Video-Manipulation-in-Pixel-Level-4e42b4f0406a4cdc98f91e7ccf9e2b6a)
    * Proud & Zhongze -- [blog](https://www.notion.so/Week-8-PIxel-manipulationWords-2-5-2b512feb883e44ff82394d770375fe99?pvs=4) | [Fullscreen](https://editor.p5js.org/zongzechan/full/IcaNJ8eJc)
+   * Meiyi & Diana -- [Pixel Art](https://editor.p5js.org/meiyi2000/full/8ngCtBZEl)
   
 ***
 
