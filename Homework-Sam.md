@@ -93,6 +93,7 @@ _other html/css resources if you are curious_
 **do**:
 1. DUE 11/16:  
   * [Complete this worksheet](https://docs.google.com/document/d/1py88iNhrJcjmCq23hMD6sWiKaobFFk2A/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true).
+2. DUE 11/30:
   * Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
       * What parameters of sound are you working with? Texture, rhythm, melody, something else?
       * Prepare 2-5 words to describe the sound as it progresses over the 60s.
