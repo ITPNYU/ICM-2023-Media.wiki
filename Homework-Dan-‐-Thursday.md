@@ -61,7 +61,7 @@
 - Sofia -- [Blog](https://buymecheesecake.notion.site/Week-8-d742c14d82a4464ea127ac5667fd7b98?pvs=4)
 - Parth -- [blog](https://www.notion.so/parthawe/Week-2-ML-5-00f4a5b8e2a446c29c623572704726e9?pvs=4)
 - Shun -- [sketch](https://editor.p5js.org/sh7361/sketches/DKxYu9GxA)
-- Fay -- [Musical Instrument](https://editor.p5js.org/Faycx/sketches/3ak-_Rsa8)
+- Fay -- [Musical Intrument](https://editor.p5js.org/Faycx/full/b_iy5rIPn)
 
 ## Week 1: Pixels
 
