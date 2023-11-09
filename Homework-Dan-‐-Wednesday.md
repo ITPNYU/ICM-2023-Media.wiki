@@ -58,7 +58,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
-- Angel -- [blog](https://angelwong.notion.site/Week-2-Fish-game-7658b81fd7d54d0eb9c77884808e871d?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/pBTjwIpCg)
+- Angel -- [blog](https://angelwong.notion.site/Week-2-Fish-game-7658b81fd7d54d0eb9c77884808e871d?pvs=4), [sketch v1](https://editor.p5js.org/angelw2/sketches/pBTjwIpCg), [sketch v2 - latest ml5 library](https://editor.p5js.org/angelw2/sketches/Hk2WsbkCy)
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekEight), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
 - Baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/2VppmwCjV)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4) [blog](https://rubyqianru.cargo.site/Machine-Learning)
