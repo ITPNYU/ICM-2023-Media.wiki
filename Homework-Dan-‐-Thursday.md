@@ -63,6 +63,7 @@
 - Shun -- [sketch](https://editor.p5js.org/sh7361/sketches/DKxYu9GxA)
 - Fay -- [Musical Instrument](https://editor.p5js.org/Faycx/sketches/b_iy5rIPn)
 - Lejing -- [blog](https://lejingqiu.notion.site/Week-9-machine-learning-d1f95092dcec425883b93e38df4c0742?pvs=4)
+- Georgia -- [blog](https://georgiachen.notion.site/ICM-Media-Machine-Learning-eb097b0f0ac841b3bc3d3b2324672cf4?pvs=4)
 
 ## Week 1: Pixels
 
