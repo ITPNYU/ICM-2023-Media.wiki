@@ -65,6 +65,7 @@
 - Lejing -- [blog](https://lejingqiu.notion.site/Week-9-machine-learning-d1f95092dcec425883b93e38df4c0742?pvs=4)
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Media-Machine-Learning-eb097b0f0ac841b3bc3d3b2324672cf4?pvs=4)
 - Fiona [blog / still pixel](https://www.notion.so/fionawshuxuan/Weekly-Media-live-camera-0771f923906748b097d79d4966107a00)
+- Wallis [blog] (https://www.notion.so/wallismb/Week-9-Machine-Learning-9da876af44174542a14be53d28fcdb2f?pvs=4) 
 - Michal [Blog](https://www.notion.so/michalshoshan/Week-09-Hand-pose-dfc51f4f3c68410b9347b671a9330562?pvs=4) ,[Hand-pose ](https://editor.p5js.org/mbs9316/sketches/WAF2-wcBT)
 ## Week 1: Pixels
 
