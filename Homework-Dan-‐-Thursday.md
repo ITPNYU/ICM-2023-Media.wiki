@@ -59,6 +59,7 @@
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Sofia -- [Blog](https://buymecheesecake.notion.site/Week-8-d742c14d82a4464ea127ac5667fd7b98?pvs=4)
+- Parth -- [blog](https://www.notion.so/parthawe/Week-2-ML-5-00f4a5b8e2a446c29c623572704726e9?pvs=4)
 
 ## Week 1: Pixels
 
