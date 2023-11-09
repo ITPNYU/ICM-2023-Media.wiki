@@ -62,6 +62,7 @@
 - Parth -- [blog](https://www.notion.so/parthawe/Week-2-ML-5-00f4a5b8e2a446c29c623572704726e9?pvs=4)
 - Shun -- [sketch](https://editor.p5js.org/sh7361/sketches/DKxYu9GxA)
 - Fay -- [Musical Instrument](https://editor.p5js.org/Faycx/sketches/b_iy5rIPn)
+- Lejing -- [blog](https://lejingqiu.notion.site/Week-9-machine-learning-d1f95092dcec425883b93e38df4c0742?pvs=4)
 
 ## Week 1: Pixels
 
