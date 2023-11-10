@@ -84,10 +84,15 @@ _other html/css resources if you are curious_
 
 **resources from class**:   
 [class 10 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)   
+[class 10 slides](https://drive.google.com/file/d/1QU4yLq3OgO0GvAB2KM5Pu70JfQlkSmI5/view?usp=sharing)  
+[demo -- mic record](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-mic-record/sketch.js)  
+[demo -- uploading sound file](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-sound/sketch.js)
+[demo -- mic level to control](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-mic/sketch.js)  
  
 ---
 **links we talked about**   
-
+[p5 keycode reference](https://p5js.org/reference/#/p5/keyCode)  
+[detecting keycode from keypress tool](https://www.toptal.com/developers/keycode)  
  
 ---
 **do**:
