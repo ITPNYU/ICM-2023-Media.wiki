@@ -91,7 +91,7 @@
 
 ***
 
-### Notes and Neurons
+## Notes and Neurons
 
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
       * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
