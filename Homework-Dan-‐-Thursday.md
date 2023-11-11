@@ -39,10 +39,10 @@
 
 ### Code Examples
 
-- 🌊 [Simple Harmonic Motion](https://editor.p5js.org/icm/sketches/E5xiq-dvq)
-- 🎹 [Toggle Oscillator](https://editor.p5js.org/icm/sketches/h-mE7o6cV)
-- 🛝 [Oscillator + Slider](https://editor.p5js.org/icm/sketches/n5EZF_Or6)
-- 👃 [ml5.js "next gen" single body part](https://editor.p5js.org/icm/sketches/QClhfSJXv)
+- 🌊 [Simple Harmonic Motion: Unit Circle](https://editor.p5js.org/icm/sketches/UeVKXqKYJ)
+- 🎹 [Oscillator + Synthesizer](https://editor.p5js.org/icm/sketches/rrYjN2WR6)
+- 🖼 [`createGraphics()` and trails](https://editor.p5js.org/icm/sketches/ClEoZR5fF)
+- 👃 [ml5.js "next gen" single body part](https://editor.p5js.org/icm/sketches/S6nfajl5Vx)
 - 💻 [all ml5.js "next generation" examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE)
 
 ### Assignment
