@@ -8,6 +8,59 @@
 
 ---
 
+## Week 3: Sound and Body
+
+### Oscillation
+
+- 📕 [Nature of Code Chapter 3](https://nature-of-code-2nd-edition.netlify.app/oscillation/)
+- 🚂 [Simple Harmonic Motion Video](https://thecodingtrain.com/tracks/the-nature-of-code-2/noc/3-angles/5-harmonic-motion)
+- 🚂 [Lissajous Curves](https://thecodingtrain.com/challenges/116-lissajous-curve-table)
+- 🎨 [Memo Akten's Simple Harmonic Motion](https://www.memo.tv/works/simple-harmonic-motion/)
+
+### Sound in p5.js
+
+- 🚂 [Sound Samples and Synthesis Videos](https://thecodingtrain.com/tracks/sound)
+- 🎹 [p5.Oscillator](https://p5js.org/reference/#/p5.Oscillator), [WaveForms](https://en.wikipedia.org/wiki/Sawtooth_wave#/media/File:Waveforms.svg)
+- 💌 [p5.Envelope](https://p5js.org/reference/#/p5.Oscillator), [ADSR](https://upload.wikimedia.org/wikipedia/commons/e/ea/ADSR_parameter.svg)
+
+### Sound Beyond p5.js
+
+- 🔊 [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+- 🎶 [Tone.js](https://tonejs.github.io/)
+
+### Project Inspiration
+
+- 🎶 Andreas Refsgaard: [Sounds from the Mouth](https://www.andreasrefsgaard.dk/projects/sounds-from-the-mouth/), [Eye Conductor](https://www.andreasrefsgaard.dk/projects/eye-conductor/)
+- 🎼 [Creatability](https://experiments.withgoogle.com/collection/creatability)
+- 🪩 [Maya Man's PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/)
+- 🎙 [MAXforum: Art Of Movement Mapping](https://www.youtube.com/watch?v=hqDnna6dqFY) Artist/Programmer Lisa Jamhoury, Artist/Technologist Mimi Yin, and Neurobiologist Dr. Ryan York discuss the creative constraints and possibilities of working with AI and movement mapping on humans (and other organisms!)
+- 💫 [Adam Harvey CVDazzle](https://adam.harvey.studio/cvdazzle/)
+- 🦎 [Connected Worlds](https://www.design-io.com/projects/connectedworlds)
+
+### Code Examples
+
+- 🌊 [Simple Harmonic Motion](https://editor.p5js.org/icm/sketches/E5xiq-dvq)
+- 🎹 [Toggle Oscillator](https://editor.p5js.org/icm/sketches/h-mE7o6cV)
+- 🛝 [Oscillator + Slider](https://editor.p5js.org/icm/sketches/n5EZF_Or6)
+- 👃 [ml5.js "next gen" single body part](https://editor.p5js.org/icm/sketches/QClhfSJXv)
+- 💻 [all ml5.js "next generation" examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE)
+
+### Assignment
+
+[A theremin](https://en.wikipedia.org/wiki/Theremin) is an electronic musical instrument controlled without physical contact. It is a quintessential example of how gesture and movement can create sound. Think about how this idea can be extended into the realm of digital interactivity and sound synthesis.
+
+For this assignment, how might you create your own version of a theremin or a similar gesture-controlled sound synthesizer using `p5.sound` for sound generation and manipulation and `ml5.js` for gesture or pose recognition.
+
+Experiment with different types of oscillators (sine, square, triangle, sawtooth) and their effects on the sound. How does changing the frequency or amplitude with your gestures alter the sound? What interactions can you create?
+
+Document your process and the challenges you faced in a blog post. Include visual and auditory documentation such as screen recordings, videos, or sound clips.
+
+**_🚨 Remember, this is just one path for your assignment! Feel free to diverge from the idea of a traditional theremin and explore other possibilities around visualizing waves, generating sound, and/or interaction through gesture. 🚨_**
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
 ### Reading and Background Material
@@ -66,11 +119,6 @@
 - Henrique -- [blog](https://henriquestockler.notion.site/Machine-Learning-fe33e7a207084bdfafb54742c49f32ed?pvs=4), [sketch](https://editor.p5js.org/hb2772/sketches/GJunH04D9)
 - AstroBoi -- [Blog](https://www.astroleeart.com/post/9-0-icm)
 - LovelyA72 -- [sketch](https://editor.p5js.org/LovelyA72/sketches/C7bVXQUUj)
-
-
-
-
-
 
 ## Week 1: Pixels
 
