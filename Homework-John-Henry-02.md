@@ -4,8 +4,8 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 
 - [Week 8 Images](#week-8-images)
 - [Week 9 Video](#week-9-video)
-<!--
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
+<!--
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
 - [Week 14 Final Project Presentation](#week-14-final-project-presentation)
@@ -147,3 +147,39 @@ All assignments are **due the night before class**
 - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
 
 ---
+
+## Week 10 Sound Analysis
+
+### [Week 10 Slides](https://docs.google.com/presentation/d/1pPaXtA1J-ZyoNZRuaciYVrDAT77Ia92aFkg7pOLmG9Q/edit#slide=id.p)
+
+### Resources
+
+- [Week 10 syllabus resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)
+- [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/xgLMHI3T8)
+
+**Other Resources**
+
+from Ellen
+
+- [What Does Sound Look Like?](https://www.npr.org/2014/04/09/300563606/what-does-sound-look-like) | [1.1 What is Sound?](http://musicandcomputersbook.com/chapter1/01_01.php) | [1.2 Amplitude](http://musicandcomputersbook.com/chapter1/01_02.php) | [1.3 Frequency, Pitch and Intervals](http://musicandcomputersbook.com/chapter1/01_03.php)
+- [But what is the Fourier Transform? A visual introduction](https://www.youtube.com/watch?v=spUNpyF58BY) by 3Blue1Brown
+- Supported media type and formats: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers)
+- p5 demos:
+  - p5.SoundFile [Basics](https://editor.p5js.org/enickles/sketches/jMBLDvqDe) | [Multiple Sound Files](https://editor.p5js.org/enickles/sketches/G9U9Q31ZT)
+  - p5.AudioIn Mic [Mic](https://editor.p5js.org/enickles/sketches/TxKfkmnEI)
+  - p5.Amplitude [Sound Files + Mic](https://editor.p5js.org/enickles/sketches/OH4HePoL0)
+  - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/FQoj-VOt8) | [Analyze](https://editor.p5js.org/enickles/sketches/kI2Md3b8e)
+- Media sources (credit the creators): [Orchestral Sample Library](http://virtualplaying.com/virtual-playing-orchestra/) | [Another Orchestral Sample Library](https://github.com/sgossner/VSCO-2-CE) | [Free Music Archive](https://freemusicarchive.org/) | [Freesound](https://freesound.org/) | [BBC Sound Effects](http://bbcsfx.acropolis.org.uk/) | [Sound of Picture](https://www.soundofpicture.com/) | Routing computer sound with [Blackhole](https://github.com/ExistentialAudio/BlackHole) | Record or generate your own!
+- Tools: [Audacity](https://www.audacityteam.org/) for audio editing | [media.io](https://www.media.io/) for converting media files
+- Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) | [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4)
+
+### Assignment due the night before our next class:
+
+- CREATE/EXPLORE •
+
+  - Work in pairs.
+  - Create an audio experience using sound synthesis. Create a blog post documenting your work.
+
+- Submit links to post and sketches [in this form](https://forms.gle/zNQRwYtGfT93CRVz6).
+
+--
