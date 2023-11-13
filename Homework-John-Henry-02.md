@@ -164,6 +164,7 @@ from Ellen
 - [What Does Sound Look Like?](https://www.npr.org/2014/04/09/300563606/what-does-sound-look-like) | [1.1 What is Sound?](http://musicandcomputersbook.com/chapter1/01_01.php) | [1.2 Amplitude](http://musicandcomputersbook.com/chapter1/01_02.php) | [1.3 Frequency, Pitch and Intervals](http://musicandcomputersbook.com/chapter1/01_03.php)
 - [But what is the Fourier Transform? A visual introduction](https://www.youtube.com/watch?v=spUNpyF58BY) by 3Blue1Brown
 - Supported media type and formats: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers)
+  - [container_selection_advice](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers#container_selection_advice)
 - p5 demos:
   - p5.SoundFile [Basics](https://editor.p5js.org/enickles/sketches/jMBLDvqDe) | [Multiple Sound Files](https://editor.p5js.org/enickles/sketches/G9U9Q31ZT)
   - p5.AudioIn Mic [Mic](https://editor.p5js.org/enickles/sketches/TxKfkmnEI)
