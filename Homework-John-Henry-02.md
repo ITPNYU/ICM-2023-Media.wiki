@@ -179,6 +179,9 @@ from Ellen
 - CREATE/EXPLORE •
 
   - Work in pairs.
+    - Work on one sketch together
+    - or work in parallel taking turns giving each other feedback
+    - Inspiration: [Pair Programming](https://en.wikipedia.org/wiki/Pair_programming)
   - Create an audio experience using sound synthesis. Create a blog post documenting your work.
 
 - Submit links to post and sketches [in this form](https://forms.gle/zNQRwYtGfT93CRVz6).
