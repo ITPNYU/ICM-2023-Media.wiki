@@ -15,7 +15,7 @@
 - [Week 9 • Nov 7 • Video and Body Point
   Estimation](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-9--nov-7--video-and-body-point-estimation)
 - [Week 10 • Nov 14 •
-  Sound](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-14--nov-15--sound)
+  Sound](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-10--nov-14--sound)
 - Week 11 • Nov 21 • Some Text, Mostly Data
 - Week 12 • Nov 28 • Final Project Proposals
 - Week 13 • Dec 5 • Final Project User Testing
