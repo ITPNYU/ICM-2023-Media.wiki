@@ -65,7 +65,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Damon -- [blog](https://wp.nyu.edu/shanghai-dc/2023/11/15/icm-media-week-03/)
 - Myrah -- [sketch](https://editor.p5js.org/myrahsa/sketches/Gr4ugtqlv)
 - Alan -- [blog](https://itp.alan.ooo/week-3-music/), [p5-arduino-instrument](https://editor.p5js.org/alanvww/sketches/_7cqPTrlc) -- only webserial for sensors' data for now, will work on ml5 later. 
-- Angel [Alien speak sketch](https://editor.p5js.org/angelw2/sketches/9r6tgESXL)
+- Angel [Alien speak sketch](https://editor.p5js.org/angelw2/sketches/9r6tgESXL), [blog](https://angelwong.notion.site/Week-3-Alien-speak-3196137dad174d18b0281d13892b8856?pvs=4)
 - Henrique -- [sketch](https://editor.p5js.org/hb2772/sketches/CRVEAIdFR)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/gJyEil9aV)
 
