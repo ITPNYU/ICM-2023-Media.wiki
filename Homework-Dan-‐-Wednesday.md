@@ -60,6 +60,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [ToF Theremin](https://icm.kmoene.com/p/210760-1504)
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
