@@ -63,6 +63,8 @@ Document your process and the challenges you faced in a blog post. Include visua
 - LovelyA72 -- [ToF Theremin](https://icm.kmoene.com/p/210760-1504)
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekNine), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/MuH74FX_X)
 - Damon -- [blog](https://wp.nyu.edu/shanghai-dc/2023/11/15/icm-media-week-03/)
+- Myrah -- [sketch](https://editor.p5js.org/myrahsa/sketches/Gr4ugtqlv)
+
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
