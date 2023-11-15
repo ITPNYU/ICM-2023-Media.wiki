@@ -67,6 +67,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Alan -- [blog](https://itp.alan.ooo/week-3-music/), [p5-arduino-instrument](https://editor.p5js.org/alanvww/sketches/_7cqPTrlc) -- only webserial for sensors' data for now, will work on ml5 later. 
 - Angel [Alien speak sketch](https://editor.p5js.org/angelw2/sketches/9r6tgESXL)
 - Henrique -- [sketch](https://editor.p5js.org/hb2772/sketches/CRVEAIdFR)
+- Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/gJyEil9aV)
 
 
 
