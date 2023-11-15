@@ -64,6 +64,8 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekNine), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/MuH74FX_X)
 - Damon -- [blog](https://wp.nyu.edu/shanghai-dc/2023/11/15/icm-media-week-03/)
 - Myrah -- [sketch](https://editor.p5js.org/myrahsa/sketches/Gr4ugtqlv)
+- Alan -- [blog](https://itp.alan.ooo/week-3-music/), [p5-arduino-instrument](https://editor.p5js.org/alanvww/sketches/_7cqPTrlc) -- only webserial for sensors' data for now, will work on ml5 later. 
+
 
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
