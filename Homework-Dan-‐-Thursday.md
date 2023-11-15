@@ -61,6 +61,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Iris -- [sketch](https://editor.p5js.org/irispractice/sketches/ZBb9A5LjG)
+- Fay -- [Webcam Theremin](https://editor.p5js.org/Faycx/sketches/VRXGD7eVc) [sinewave. isSinging](https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6)
 
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
