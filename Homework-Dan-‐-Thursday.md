@@ -60,6 +60,8 @@ Document your process and the challenges you faced in a blog post. Include visua
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- Iris -- [sketch](https://editor.p5js.org/irispractice/sketches/ZBb9A5LjG)
+
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
