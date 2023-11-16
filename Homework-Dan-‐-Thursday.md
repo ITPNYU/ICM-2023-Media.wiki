@@ -66,7 +66,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Sofia -- [blog](https://buymecheesecake.notion.site/Week-9-72c231e4937242fcb8c2dc307d39bb0c)
 - Wallis -- [sketch](https://editor.p5js.org/wcm9947/sketches/25BHHSkNM)
 - Sao -- [sketch](https://editor.p5js.org/so2400/sketches/IFeUqYTgF)
-- Lejing [blog](https://lejingqiu.notion.site/Week-10-sound-8747b2b50dab4fb0a6513313be4a8465?pvs=4)
+- Lejing -- [blog](https://lejingqiu.notion.site/Week-10-sound-8747b2b50dab4fb0a6513313be4a8465?pvs=4)
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
