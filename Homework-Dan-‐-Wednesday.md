@@ -8,6 +8,50 @@
 
 ---
 
+## Week 4: Data and APIs
+
+[Additional Reading and Resources](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/06_data.md)
+
+### Reading
+
+- [Missing Data](https://github.com/MimiOnuoha/missing-datasets)
+- [Datasets for Datasheets](https://arxiv.org/pdf/1803.09010.pdf)
+- [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api) by Jer Thorp
+
+### Tutorials
+
+- 🚂 [Data and APIs Playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+- 🚂 [The Climate Spiral](https://thecodingtrain.com/challenges/178-climate-spiral)
+- 🚂 [Mapping Earthquake Data](https://thecodingtrain.com/challenges/57-mapping-earthquake-data)
+- 🚂 [Wikipedia API](https://thecodingtrain.com/challenges/75-wikipedia-api)
+- 📕 [p5.js loading external data with p5.js](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+
+### Assignment
+
+Load "external" data in a p5.js sketch. You may use data of any format, loading a file uploaded to the web editor, or data from an API. Use [loadJSON()](https://p5js.org/reference/#/p5/loadJSON) or [loadTable()](https://p5js.org/reference/#/p5/loadTable) depending on the format. Some possibilities:
+
+- Look through [Corpora](https://github.com/dariusk/corpora) and download a JSON file for use in a p5.js sketch.
+- Collect your own data and create a JSON or CSV file!
+- [Use any of the APIs from this example collection.](https://editor.p5js.org/icm/collections/Q8g5_9CTy). Some require you to sign up for an API key, and some you can use without one.
+  - [Wikipedia API](https://en.wikipedia.org/w/api.php)
+  - [Tomorrow Weather API](https://www.tomorrow.io/weather-api/)
+  - [Giphy API](https://developers.giphy.com/)
+  - [NYTimes API](https://developer.nytimes.com/apis)
+  - [Datamuse](https://www.datamuse.com/api/)
+- Try an API not listed!
+
+Write a "data biography" (Thank you to Ellen Nickles for this term) for your data. Have the maintainers of this dataset or API made this information easily available? Here is a selection of questions to consider inspired by the readings.
+
+1. **What is the purpose of this dataset and who created it?**
+2. **What type of data is in the dataset and how many items does it contain?**
+3. **How was the data collected and what method was used to select the data?**
+4. **What are the known limitations, biases, or potential uses of this dataset?**
+5. **In what types of projects or studies could this dataset be appropriately used?**
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+
 ## Week 3: Sound and Body
 
 ### Oscillation
@@ -68,8 +112,6 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Angel [Alien speak sketch](https://editor.p5js.org/angelw2/sketches/9r6tgESXL), [blog](https://angelwong.notion.site/Week-3-Alien-speak-3196137dad174d18b0281d13892b8856?pvs=4)
 - Henrique -- [sketch](https://editor.p5js.org/hb2772/sketches/CRVEAIdFR)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/gJyEil9aV)
-
-
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
