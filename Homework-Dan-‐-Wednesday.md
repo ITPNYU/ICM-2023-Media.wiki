@@ -60,6 +60,16 @@ Document your process and the challenges you faced in a blog post. Include visua
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [ToF Theremin](https://icm.kmoene.com/p/210760-1504)
+- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekNine), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/MuH74FX_X)
+- Damon -- [blog](https://wp.nyu.edu/shanghai-dc/2023/11/15/icm-media-week-03/)
+- Myrah -- [sketch](https://editor.p5js.org/myrahsa/sketches/Gr4ugtqlv)
+- Alan -- [blog](https://itp.alan.ooo/week-3-music/), [p5-arduino-instrument](https://editor.p5js.org/alanvww/sketches/_7cqPTrlc) -- [HandPose Piano (Not Finished)](https://editor.p5js.org/alanvww/sketches/8LSBoeWLI)
+- Angel [Alien speak sketch](https://editor.p5js.org/angelw2/sketches/9r6tgESXL), [blog](https://angelwong.notion.site/Week-3-Alien-speak-3196137dad174d18b0281d13892b8856?pvs=4)
+- Henrique -- [sketch](https://editor.p5js.org/hb2772/sketches/CRVEAIdFR)
+- Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/gJyEil9aV)
+
+
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
@@ -115,7 +125,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekEight), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
 - Baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/2VppmwCjV)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4) [blog](https://rubyqianru.cargo.site/Machine-Learning)
-- Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/) -- [Will update sketch later]
+- Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/) -- [Sketch](https://editor.p5js.org/alanvww/sketches/GrRZDgGsc)
 - Henrique -- [blog](https://henriquestockler.notion.site/Machine-Learning-fe33e7a207084bdfafb54742c49f32ed?pvs=4), [sketch](https://editor.p5js.org/hb2772/sketches/GJunH04D9)
 - AstroBoi -- [Blog](https://www.astroleeart.com/post/9-0-icm)
 - LovelyA72 -- [sketch](https://editor.p5js.org/LovelyA72/sketches/C7bVXQUUj)
