@@ -32,7 +32,7 @@ Load "external" data in a p5.js sketch. You may use data of any format, loading 
 
 - Look through [Corpora](https://github.com/dariusk/corpora) and download a JSON file for use in a p5.js sketch.
 - Collect your own data and create a JSON or CSV file!
-- [Use any of the APIs from this example collection.](https://editor.p5js.org/icm/collections/Q8g5_9CTy). Some require you to sign up for an API key, and some you can use without one.
+- [Use any of the APIs from this example collection](https://editor.p5js.org/icm/collections/Q8g5_9CTy). Some require you to sign up for an API key, and some you can use without one.
   - [Wikipedia API](https://en.wikipedia.org/w/api.php)
   - [Tomorrow Weather API](https://www.tomorrow.io/weather-api/)
   - [Giphy API](https://developers.giphy.com/)
