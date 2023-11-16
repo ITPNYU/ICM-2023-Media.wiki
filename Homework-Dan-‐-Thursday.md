@@ -61,7 +61,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Iris -- [sketch](https://editor.p5js.org/irispractice/sketches/ZBb9A5LjG)
-- Fay -- [Webcam Theremin](https://editor.p5js.org/Faycx/sketches/VRXGD7eVc), [sinewave. isSinging](https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6) [Blog](https://www.faycai.com/icm/speaker)(https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6)
+- Fay -- [Webcam Theremin](https://editor.p5js.org/Faycx/sketches/VRXGD7eVc), [sinewave. isSinging](https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6), [Blog](https://www.faycai.com/icm/speaker)(https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6)
 - Sangyu -- [sketch](https://editor.p5js.org/sangyu/sketches/keLRmwbby)
 - Sofia -- [blog](https://buymecheesecake.notion.site/Week-9-72c231e4937242fcb8c2dc307d39bb0c)
 
