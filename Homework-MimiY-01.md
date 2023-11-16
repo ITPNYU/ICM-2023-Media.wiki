@@ -2,7 +2,8 @@
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/04_sound.md)
    - Code Examples:
-      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)| [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+      - Melody Makers: [Outer-space versus Home](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)| [Steps and Leaps with random() and noise()](https://editor.p5js.org/icm4.0/sketches/MQEeqoeUk) | [Repetition with sin()](https://editor.p5js.org/icm4.0/sketches/WEzyT1S-0)
+      - [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
       - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
       - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
       - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
@@ -11,7 +12,6 @@
    - Listening Examples
       - [Doe-a-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
       - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
-      - [It's a hard rain a gonna fallin'](https://www.youtube.com/watch?v=T5al0HmR4to)
       - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
       - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
