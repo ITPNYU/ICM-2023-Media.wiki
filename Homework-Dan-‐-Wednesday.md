@@ -42,11 +42,11 @@ Load "external" data in a p5.js sketch. You may use data of any format, loading 
 
 Write a "data biography" (Thank you to Ellen Nickles for this term) for your data. Have the maintainers of this dataset or API made this information easily available? Here is a selection of questions to consider inspired by the readings.
 
-1. **What is the purpose of this dataset and who created it?**
-2. **What type of data is in the dataset and how many items does it contain?**
-3. **How was the data collected and what method was used to select the data?**
-4. **What are the known limitations, biases, or potential uses of this dataset?**
-5. **In what types of projects or studies could this dataset be appropriately used?**
+1. What is the purpose of this dataset and who created it?**
+2. What type of data is in the dataset and how many items does it contain?
+3. How was the data collected and what method was used to select the data?
+4. What are the known limitations, biases, or potential uses of this dataset? What is _missing_?
+5. In what types of projects or studies could this dataset be appropriately used?
 
 ### Homework Links
 
