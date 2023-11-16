@@ -64,6 +64,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Fay -- [Webcam Theremin](https://editor.p5js.org/Faycx/sketches/VRXGD7eVc), [sinewave. isSinging](https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6), [blog](https://www.faycai.com/icm/speaker)
 - Sangyu -- [sketch](https://editor.p5js.org/sangyu/sketches/keLRmwbby), [blog](https://www.notion.so/sangyu-chen/Week3-e6d45120eec74317b76d9b740a2822d9)
 - Sofia -- [blog](https://buymecheesecake.notion.site/Week-9-72c231e4937242fcb8c2dc307d39bb0c)
+- Wallis -- [sketch](https://editor.p5js.org/wcm9947/sketches/25BHHSkNM)
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
