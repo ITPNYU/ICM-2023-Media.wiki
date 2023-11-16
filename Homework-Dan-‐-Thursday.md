@@ -65,6 +65,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Sangyu -- [sketch](https://editor.p5js.org/sangyu/sketches/keLRmwbby), [blog](https://www.notion.so/sangyu-chen/Week3-e6d45120eec74317b76d9b740a2822d9)
 - Sofia -- [blog](https://buymecheesecake.notion.site/Week-9-72c231e4937242fcb8c2dc307d39bb0c)
 - Wallis -- [sketch](https://editor.p5js.org/wcm9947/sketches/25BHHSkNM)
+- Sao -- [sketch](https://editor.p5js.org/so2400/sketches/IFeUqYTgF)
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
@@ -125,6 +126,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Fiona [blog / still pixel](https://www.notion.so/fionawshuxuan/Weekly-Media-live-camera-0771f923906748b097d79d4966107a00)
 - Wallis [blog](https://wallismb.notion.site/Week-9-Machine-Learning-9da876af44174542a14be53d28fcdb2f?pvs=4)
 - Michal [Blog](https://www.notion.so/michalshoshan/Week-09-Hand-pose-dfc51f4f3c68410b9347b671a9330562?pvs=4) ,[Hand-pose ](https://editor.p5js.org/mbs9316/sketches/WAF2-wcBT)
+
 
 ## Week 1: Pixels
 
