@@ -266,7 +266,7 @@ from Ellen p5 demos:
 
 - [ml5js collections](https://editor.p5js.org/ml5/collections/pUzWMkdmE)
 - [ml5js documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
-- [ml5js next-gen](https://github.com/ml5js/ml5-next-gen)
+<!-- - [ml5js next-gen](https://github.com/ml5js/ml5-next-gen) -->
 
 #### fourier-transform
 
