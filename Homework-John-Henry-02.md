@@ -273,6 +273,19 @@ from Ellen p5 demos:
 - [Coding Challenge 130.2: Drawing with Fourier Transform and Epicycles](https://editor.p5js.org/codingtrain/sketches/jawHqwfda)
 - [drawing-with-fourier-transform-and-epicycles](https://thecodingtrain.com/challenges/130-drawing-with-fourier-transform-and-epicycles)
 
+### example sketches
+
+- https://editor.p5js.org/jht1493/sketches/QWKytZi9v
+
+  - play 3 scales and graph amplitude using layers
+
+- https://editor.p5js.org/jht1493/sketches/S47diDJcd
+
+  - keyPressed 1QAZ FFT
+
+- https://editor.p5js.org/jht1493/sketches/IFght-gvV
+  - Play a series of notes and graph FFT
+
 ### Assignment due the night before our next class:
 
 - CREATE/EXPLORE • Create an audio experience using sound synthesis. Create a blog post documenting your work.
