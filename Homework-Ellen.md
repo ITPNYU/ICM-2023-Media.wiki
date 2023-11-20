@@ -16,10 +16,14 @@
   Estimation](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-9--nov-7--video-and-body-point-estimation)
 - [Week 10 • Nov 14 •
   Sound](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-10--nov-14--sound)
-- Week 11 • Nov 21 • Some Text, Mostly Data
-- Week 12 • Nov 28 • Final Project Proposals
-- Week 13 • Dec 5 • Final Project User Testing
-- Week 14 • Dec 12 • Final Project Presentations
+- [Week 11 • Nov 21 • Some Text, Mostly
+  Data](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-11--nov-21--some-text-mostly-data)
+- [Week 12 • Nov 28 • Final Project
+  Proposals](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-12--nov-28--final-project-proposals)
+- [Week 13 • Dec 5 • Final Project User
+  Testing](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-13--dec-5--final-project-user-testing)
+- [Week 14 • Dec 12 • Final Project
+  Presentations](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-12--dec-12--final-project-presentations)
 
 ## About Our Course
 
@@ -474,3 +478,249 @@ A big part of learning at ITP is learning from each other. Share your work and i
     on sound analysis
     ([code](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js_sound))
     ~36min
+
+## Week 11 • Nov 21 • Some Text, Mostly Data
+
+### In class
+
+- Listen to homework
+- Data
+  - of Sound
+  - of Text
+  - as JSON
+  - from API
+- Final project overview
+
+### Examples
+
+- Sound
+  - p5 examples
+    - [Amplitude of sample](https://editor.p5js.org/enickles/sketches/h8pK0cuGg)
+    - [FFT Waveform](https://editor.p5js.org/enickles/sketches/TOTrUSUud)
+    - [FFT Analyze](https://editor.p5js.org/enickles/sketches/yJHylD2CR)
+  - Related projects
+    - [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/)
+    - [Pink Trombone](https://imaginary.github.io/pink-trombone/)
+- Text
+  - [Syllabus
+    resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md)
+  - Font resources
+    - [Adding Google Web
+      Fonts](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts)
+    - [Uploading Custom Font
+      Files](https://github.com/processing/p5.js/wiki/How-to-load-custom-fonts-to-p5.js-web-editor)
+    - [Font Squirrel: Free Font Utopia](https://www.fontsquirrel.com/)
+    - [The League of Movable Type](https://www.theleagueofmoveabletype.com/)
+  - p5 examples
+    - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
+    - [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
+    - [Random story
+      starters](https://editor.p5js.org/enickles/sketches/cdFsXcuk2)
+    - [Draw with lines from a
+      poem](https://editor.p5js.org/enickles/sketches/PdtF99FVE)
+    - [Book word and keyword
+      count](https://editor.p5js.org/enickles/sketches/fDwMQxDAe)
+    - [Draw one word at a
+      time](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+    - Carrie Wang's [Scrolling Text and Drawing the Text
+      Array](https://carriesijiawang.com/3cc/)
+    - Allison Parrish's [Interactive Type
+      Examples](http://comptypo.decontextualize.com/public/interactive-demos.html)
+    - Generative Design [P.3. Type
+      Examples](http://www.generative-gestaltung.de/2/)
+  - Related projects  
+    - [the html review](https://thehtml.review/)
+    - [Type Dynamics by
+      Lust](https://www.designboom.com/design/typedynamics-by-jurriaan-schroferlust-12-24-2013/)
+    - [Text Rain by Romy Achituv & Camille
+      Utterback](http://camilleutterback.com/projects/text-rain/)
+    - [Legible City by Jeffrey Shaw and Dirk
+      Groeneveld](https://www.jeffreyshawcompendium.com/portfolio/legible-city/)
+    - [How to Make a Dadaist
+      Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html)
+    - [The Oulipo Group’s Generative Word Games](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/)
+    - [Writing with the Machine with Robin Sloan](https://vimeo.com/232545219)
+    - [Google Experiments AI + Writing
+      Collection](https://experiments.withgoogle.com/collection/aiwriting)
+- Data & APIs
+  - [Syllabus
+    resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/06_data.md)
+  - JSON resources
+    - [Working with
+      JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+    - [JSON Formatter Chrome
+      Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+    - [Formatting and Validating
+      JSON](https://jsonformatter.curiousconcept.com/#)
+    - [Coding Train Intro to Data and
+      APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+      (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
+  - p5 examples
+    - [JavaScript Object Literal vs JSON Data
+      Format](https://editor.p5js.org/enickles/sketches/uXBCatQik)
+    - [JSON Data File
+      example](https://editor.p5js.org/enickles/sketches/qfK2Tgi-e)
+    - Querying an API: [Visualize temperature from Open
+      Weather](https://editor.p5js.org/enickles/sketches/0kPmT0MHS)
+  - Data sources
+    - You!
+    - [Static Corpora](https://github.com/dariusk/corpora/tree/master/data)
+    - [Public APIs](https://github.com/public-apis/public-apis)
+    - [Data is Plural](https://tinyletter.com/data-is-plural/archive)
+  - Related projects
+    - [Shirley Wu](https://shirleywu.studio/)
+    - [Jason Snell](https://www.primary-assembly.com/)
+    - [The Library of Missing Datasets by Mimi
+      Onuoha](https://mimionuoha.com/the-library-of-missing-datasets)
+    - [Listen to Wikipedia by Stephen LaPorte and Mahmoud
+      Hashemi](http://listen.hatnote.com/)
+    - [See, also: A collection of our favorite visualizations built on Wikipedia
+      data, curated by Hatnote](https://seealso.org/)
+    - [Numbers Series: performance and sound installations by Mendi + Keith
+      Obadike](https://blacksoundart.com/#/numbers-station-series/), related
+      article: [Reading the Numbers of
+      Stop-and-Frisk](https://hyperallergic.com/237694/reading-the-numbers-of-stop-and-frisk/)
+    - [We Need Us by Julie
+      Freeman](https://blog.ted.com/data-becomes-art-in-julie-freemans-we-need-us/)
+    - [The True Colors of America’s Political Spectrum Are Gray and
+      Green](https://www.nytimes.com/interactive/2020/09/02/upshot/america-political-spectrum.html?smid=ig-nytimes&crl8_id=df46973f-1c4b-49ab-a8c6-0b6b035569f9)*
+    - [Dear Data by Giorgia Lupi and Stefanie
+      Posavec](http://giorgialupi.com/dear-data)
+    - [Sleep Drawings by Laurie
+      Frick](https://www.lauriefrick.com/sleepdrawings)
+    - [Visual Essays by The Pudding](https://pudding.cool/)
+    - [Heartmonic (heart+harmonic)](https://www.thelisapark.com/work/heartmonic)
+      and [Eunoia (Version 2)](https://www.thelisapark.com/work/eunoia2) by
+      [Lisa Park](https://www.thelisapark.com/)
+    - [Engaging the Data Science Community with Met Open Access
+      API](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-computer-learning)
+    - [45 Ways to Communicate Two
+      Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
+    - *Free NYTimes subscription via
+      [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
+
+### Final Project Assignment
+
+- DESCRIPTION
+  - Your final project is an open-ended creative project that builds off or is
+    inspired by the concepts in this class. It is also an opportunity to push
+    your abilities to produce something that utilizes what you have learned. The
+    final project includes:
+    - presenting a proposal to our class in Week 12,
+    - user testing a prototype of the project with our class in Week 13,
+    - and documenting your project in a blog post (or Notion, Google Doc, etc)
+      including your code contributions to the project, when the project is
+      shared during final presentations in Week 14.
+  - There is no requirement to use a particular aspect of programming.
+    Focus on an idea that excites you, and choose the best programming concepts
+    and tools to help you realize it.
+  - You can take something you've already made and develop it further or create
+    something entirely new.
+  - Final projects can be one part of a larger project integrated with a
+    different class.
+  - Final projects can be collaborations with anyone in any class. Group
+    projects are welcome and encouraged, and it is expected that everyone
+    contribute their own code to the project.
+  - It’s okay to keep things simple and small in scope. If your project idea is
+    a big one, consider documenting the larger idea but implementing just a
+    small piece of it.
+  - Also consider making a final project for a small audience such as our class
+    or for a single person like a family member, friend, or yourself as a way to
+    focus your idea and design process.
+- EXAMPLES from ITP/IMA/IMA Low Res [Spring Show
+  2020](https://itp.nyu.edu/shows/spring2020/projects/) | [Winter Show
+  2020](https://itp.nyu.edu/shows/winter2020/projects/) | [Spring Show
+  2021](https://itp.nyu.edu/shows/spring2021/project-directory/)
+
+### Assignment due at the start of our next class
+
+- FINAL PROJECT PROPOSAL
+  - PART 1 • Research your project and collect some notes, such as:
+    - **Inspirations** • How did you become interested in this idea? quotes,
+      photographs, products, projects, people, music, political events, social
+      ills
+    - **Source material** • Drawings, images, videos, sounds, text
+    - **Code** • Your own sketches and/or other people's sketches
+    - **Ideas for title** • And maybe a 1-sentence description?
+    - **Context** • What is the story? Who's it for? How will people experience
+      it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is
+      it to provoke something?
+    - **Questions for your classmates** • What are you unsure of, conceptually
+      and technically? On what aspect(s) would you like feedback?
+  - PART 2 • Add [two (2) to three (3) slides to this
+    deck](https://docs.google.com/presentation/d/1ntD6YWoMCEqePfzakYa1DCZhSyNAnn5oYVr6d-oBCJw/edit#slide=id.p)
+    to share your proposal. Consider using the list above as an outline to
+    illustrate what’s in your head(s), e.g. include some keywords, images, or
+    embed video, etc. Everyone will have ~4 minutes each to share in our next
+    class.
+
+## Week 12 • Nov 28 • Final Project Proposals
+
+### In class
+
+- Final project proposals
+- Discuss final project user testing
+
+### Assignment due at the start of next class
+
+- FINAL PROJECT PROTOTYPE
+  - PART 1 • Create a working prototype of your final project to user test in
+    class next week.
+    - If your project is screen-based, be prepared to share a live sketch,
+      full-screen if possible.
+    - If your project involves some type of physical interaction, ideally bring
+      it to class or show a short video (~2 min)
+  - PART 2 • Consider the kind of feedback that will be most useful for your
+    project's development. Prepare some open-ended questions for your testers
+    that focus on specific aspects of your project that you’re unsure of or want
+    to know more about, e.g. “What did you take away from this project?” instead
+    of “Do you get that my project is about XYZ?​”
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+
+## Week 13 • Dec 5 • Final Project User Testing
+
+### In class
+
+- User testing
+- Discuss final project documentation and presentations
+
+### Assignment due at the start of next class
+
+- FINAL PROJECT
+  - PART 1 • Complete your final project.
+  - PART 2 • Write your final project documentation in the form of a blog post
+    (or Notion, Google Doc, etc). It's up to you to figure out how to best
+    document your project. Here are some guidelines if you aren't sure what to
+    include:
+    - Title and a brief written description
+    - Visual documentation such as a sketch running online, images, video, etc.
+    - References such as links to related projects, code samples, etc.
+    - What were some of the successes and challenges? What did you learn?
+    - How do you feel about WHY you want to use code in your work now compared
+      with the beginning of the semester?
+    - If you are struggling with your project and can't get things to work, you
+      should feel free to put your energy into writing about what didn't work
+      (and vent any frustrations).
+    - Next steps to further develop the project.
+    - If the project is a collaboration, each person needs to contribute code
+      and submit a post documenting their contributions., to the project.
+    - Be sure to [cite the
+      sources](https://github.com/ITPNYU/ICM-2023-Media#statement-of-academic-integrity)
+      of any material / code you use with the exception of examples provided by
+      the instructors or demonstrated for the course.
+  - PART 3 • Prepare a ~4-5 minute presentation to demonstrate what your project
+    does that emphasizes its computational aspects. Feel free to include any
+    questions to direct feedback after your presentation.  
+    - If your project is interactive, be prepared to share a live sketch online.
+      Aim to share a project running full-screen.
+    - If your project involves physical interaction, as a backup, prepare a
+      short video (~2 min) of the experience.
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+
+## Week 14 • Dec 12 • Final Project Presentations
+
+### In class
+
+- Welcome and general notes
+- Final project presentations
+- Course evaluation (link TBA)
