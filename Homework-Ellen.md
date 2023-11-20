@@ -23,7 +23,7 @@
 - [Week 13 • Dec 5 • Final Project User
   Testing](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-13--dec-5--final-project-user-testing)
 - [Week 14 • Dec 12 • Final Project
-  Presentations](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-14--dec-5--final-project-user-testing)
+  Presentations](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen/#week-14--dec-12--final-project-presentations)
 
 ## About Our Course
 
