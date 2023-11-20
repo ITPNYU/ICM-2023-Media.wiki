@@ -262,6 +262,17 @@ from Ellen p5 demos:
   - [Semi-Conductor](https://semiconductor.withgoogle.com/)
   - [Body Synth](https://experiments.withgoogle.com/body-synth)
 
+#### ml5-next-gen
+
+- [ml5js collections](https://editor.p5js.org/ml5/collections/pUzWMkdmE)
+- [ml5js documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
+- [ml5js next-gen](https://github.com/ml5js/ml5-next-gen)
+
+#### fourier-transform
+
+- [drawing-with-fourier-transform-and-epicycles](https://thecodingtrain.com/challenges/130-drawing-with-fourier-transform-and-epicycles)
+- [Coding Challenge 130.2: Drawing with Fourier Transform and Epicycles](https://editor.p5js.org/codingtrain/sketches/jawHqwfda)
+
 ### Assignment due the night before our next class:
 
 - CREATE/EXPLORE • Create an audio experience using sound synthesis. Create a blog post documenting your work.
