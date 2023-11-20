@@ -270,8 +270,8 @@ from Ellen p5 demos:
 
 #### fourier-transform
 
-- [drawing-with-fourier-transform-and-epicycles](https://thecodingtrain.com/challenges/130-drawing-with-fourier-transform-and-epicycles)
 - [Coding Challenge 130.2: Drawing with Fourier Transform and Epicycles](https://editor.p5js.org/codingtrain/sketches/jawHqwfda)
+- [drawing-with-fourier-transform-and-epicycles](https://thecodingtrain.com/challenges/130-drawing-with-fourier-transform-and-epicycles)
 
 ### Assignment due the night before our next class:
 
