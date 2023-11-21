@@ -38,6 +38,7 @@ Load "external" data in a p5.js sketch. You may use data of any format, loading 
   - [Giphy API](https://developers.giphy.com/)
   - [NYTimes API](https://developer.nytimes.com/apis)
   - [Datamuse](https://www.datamuse.com/api/)
+- [More data sources to explore, add to this!](https://github.com/ITPNYU/ICM-2023-Media/wiki/Data-Sources)
 - Try an API not listed!
 
 Write a "data biography" (Thank you to Ellen Nickles for this term) for your data. Have the maintainers of this dataset or API made this information easily available? Here is a selection of questions to consider inspired by the readings.
