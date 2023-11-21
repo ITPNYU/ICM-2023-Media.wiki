@@ -40,11 +40,12 @@ Load "external" data in a p5.js sketch. You may use data of any format, loading 
   - [Giphy API](https://developers.giphy.com/)
   - [NYTimes API](https://developer.nytimes.com/apis)
   - [Datamuse](https://www.datamuse.com/api/)
+- [More data sources to explore, add to this!](https://github.com/ITPNYU/ICM-2023-Media/wiki/Data-Sources)
 - Try an API not listed!
 
 Write a "data biography" (Thank you to Ellen Nickles for this term) for your data. Have the maintainers of this dataset or API made this information easily available? Here is a selection of questions to consider inspired by the readings.
 
-1. What is the purpose of this dataset and who created it?**
+1. What is the purpose of this dataset and who created it?\*\*
 2. What type of data is in the dataset and how many items does it contain?
 3. How was the data collected and what method was used to select the data?
 4. What are the known limitations, biases, or potential uses of this dataset? What is _missing_?
@@ -174,7 +175,6 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Fiona [blog / still pixel](https://www.notion.so/fionawshuxuan/Weekly-Media-live-camera-0771f923906748b097d79d4966107a00)
 - Wallis [blog](https://wallismb.notion.site/Week-9-Machine-Learning-9da876af44174542a14be53d28fcdb2f?pvs=4)
 - Michal [Blog](https://www.notion.so/michalshoshan/Week-09-Hand-pose-dfc51f4f3c68410b9347b671a9330562?pvs=4) ,[Hand-pose ](https://editor.p5js.org/mbs9316/sketches/WAF2-wcBT)
-
 
 ## Week 1: Pixels
 
