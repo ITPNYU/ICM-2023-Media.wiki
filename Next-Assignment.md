@@ -1,9 +1,34 @@
+## Week 12
+
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
+   - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
+   - [Re-order Words](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+   - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
+
+* READ AND WATCH:
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * What does it mean to understanding something?
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1e-54yK8uJiTzIFRuPpSIfqoki-u7rBqB/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+
+***
+
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/04_sound.md)
    - Code Examples:
-      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)| [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
-      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+      - Melody Makers: [Outer-space versus Home](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)| [Steps and Leaps with random() and noise()](https://editor.p5js.org/icm4.0/sketches/MQEeqoeUk) | [Repetition with sin()](https://editor.p5js.org/icm4.0/sketches/WEzyT1S-0)
+      - [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
       - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
       - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
       - [Shifting pitch using playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)

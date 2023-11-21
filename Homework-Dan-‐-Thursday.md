@@ -8,6 +8,52 @@
 
 ---
 
+---
+
+## Week 4: Data and APIs
+
+[Additional Reading and Resources](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/06_data.md)
+
+### Reading
+
+- [Missing Data](https://github.com/MimiOnuoha/missing-datasets)
+- [Datasets for Datasheets](https://arxiv.org/pdf/1803.09010.pdf)
+- [Data v. Information](http://eleven.fibreculturejournal.org/fcj-067-art-against-information-case-studies-in-data-practice/)
+
+### Tutorials
+
+- 🚂 [Data and APIs Playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+- 🚂 [The Climate Spiral](https://thecodingtrain.com/challenges/178-climate-spiral)
+- 🚂 [Mapping Earthquake Data](https://thecodingtrain.com/challenges/57-mapping-earthquake-data)
+- 🚂 [Wikipedia API](https://thecodingtrain.com/challenges/75-wikipedia-api)
+- 📕 [p5.js loading external data with p5.js](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+
+### Assignment
+
+Load "external" data in a p5.js sketch. You may use data of any format, loading a file uploaded to the web editor, or data from an API. Use [loadJSON()](https://p5js.org/reference/#/p5/loadJSON) or [loadTable()](https://p5js.org/reference/#/p5/loadTable) depending on the format. Some possibilities:
+
+- Look through [Corpora](https://github.com/dariusk/corpora) and download a JSON file for use in a p5.js sketch.
+- Collect your own data and create a JSON or CSV file!
+- [Use any of the APIs from this example collection](https://editor.p5js.org/icm/collections/Q8g5_9CTy). Some require you to sign up for an API key, and some you can use without one.
+  - [Wikipedia API](https://en.wikipedia.org/w/api.php)
+  - [Tomorrow Weather API](https://www.tomorrow.io/weather-api/)
+  - [Giphy API](https://developers.giphy.com/)
+  - [NYTimes API](https://developer.nytimes.com/apis)
+  - [Datamuse](https://www.datamuse.com/api/)
+- Try an API not listed!
+
+Write a "data biography" (Thank you to Ellen Nickles for this term) for your data. Have the maintainers of this dataset or API made this information easily available? Here is a selection of questions to consider inspired by the readings.
+
+1. What is the purpose of this dataset and who created it?**
+2. What type of data is in the dataset and how many items does it contain?
+3. How was the data collected and what method was used to select the data?
+4. What are the known limitations, biases, or potential uses of this dataset? What is _missing_?
+5. In what types of projects or studies could this dataset be appropriately used?
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+
 ## Week 3: Sound and Body
 
 ### Oscillation
@@ -61,8 +107,13 @@ Document your process and the challenges you faced in a blog post. Include visua
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Iris -- [sketch](https://editor.p5js.org/irispractice/sketches/ZBb9A5LjG)
-- Fay -- [Webcam Theremin](https://editor.p5js.org/Faycx/sketches/VRXGD7eVc), [sinewave. isSinging](https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6)
-- Sangyu -- [sketch](https://editor.p5js.org/sangyu/sketches/keLRmwbby)
+- Fay -- [Webcam Theremin](https://editor.p5js.org/Faycx/sketches/VRXGD7eVc), [sinewave. isSinging](https://editor.p5js.org/Faycx/sketches/PJ-x3Oku6), [blog](https://www.faycai.com/icm/speaker)
+- Sangyu -- [sketch](https://editor.p5js.org/sangyu/sketches/keLRmwbby), [blog](https://www.notion.so/sangyu-chen/Week3-e6d45120eec74317b76d9b740a2822d9)
+- Sofia -- [blog](https://buymecheesecake.notion.site/Week-9-72c231e4937242fcb8c2dc307d39bb0c)
+- Wallis -- [sketch](https://editor.p5js.org/wcm9947/sketches/25BHHSkNM)
+- Sao -- [sketch](https://editor.p5js.org/so2400/sketches/IFeUqYTgF)
+- Lejing -- [blog](https://lejingqiu.notion.site/Week-10-sound-8747b2b50dab4fb0a6513313be4a8465?pvs=4)
+- Michal [Blog](https://www.notion.so/michalshoshan/Week-10-A-theremin-6f747b6bedd04b67a7f698fda6148c03?pvs=4)
 
 ## Week 2: Introduction to Machine Learning (w/ Pixels!)
 
@@ -123,6 +174,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 - Fiona [blog / still pixel](https://www.notion.so/fionawshuxuan/Weekly-Media-live-camera-0771f923906748b097d79d4966107a00)
 - Wallis [blog](https://wallismb.notion.site/Week-9-Machine-Learning-9da876af44174542a14be53d28fcdb2f?pvs=4)
 - Michal [Blog](https://www.notion.so/michalshoshan/Week-09-Hand-pose-dfc51f4f3c68410b9347b671a9330562?pvs=4) ,[Hand-pose ](https://editor.p5js.org/mbs9316/sketches/WAF2-wcBT)
+
 
 ## Week 1: Pixels
 

@@ -16,7 +16,7 @@
 
 - [Missing Data](https://github.com/MimiOnuoha/missing-datasets)
 - [Datasets for Datasheets](https://arxiv.org/pdf/1803.09010.pdf)
-- [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api) by Jer Thorp
+- [Data v. Information](http://eleven.fibreculturejournal.org/fcj-067-art-against-information-case-studies-in-data-practice/)
 
 ### Tutorials
 
@@ -32,7 +32,7 @@ Load "external" data in a p5.js sketch. You may use data of any format, loading 
 
 - Look through [Corpora](https://github.com/dariusk/corpora) and download a JSON file for use in a p5.js sketch.
 - Collect your own data and create a JSON or CSV file!
-- [Use any of the APIs from this example collection.](https://editor.p5js.org/icm/collections/Q8g5_9CTy). Some require you to sign up for an API key, and some you can use without one.
+- [Use any of the APIs from this example collection](https://editor.p5js.org/icm/collections/Q8g5_9CTy). Some require you to sign up for an API key, and some you can use without one.
   - [Wikipedia API](https://en.wikipedia.org/w/api.php)
   - [Tomorrow Weather API](https://www.tomorrow.io/weather-api/)
   - [Giphy API](https://developers.giphy.com/)
@@ -43,11 +43,11 @@ Load "external" data in a p5.js sketch. You may use data of any format, loading 
 
 Write a "data biography" (Thank you to Ellen Nickles for this term) for your data. Have the maintainers of this dataset or API made this information easily available? Here is a selection of questions to consider inspired by the readings.
 
-1. **What is the purpose of this dataset and who created it?**
-2. **What type of data is in the dataset and how many items does it contain?**
-3. **How was the data collected and what method was used to select the data?**
-4. **What are the known limitations, biases, or potential uses of this dataset?**
-5. **In what types of projects or studies could this dataset be appropriately used?**
+1. What is the purpose of this dataset and who created it?**
+2. What type of data is in the dataset and how many items does it contain?
+3. How was the data collected and what method was used to select the data?
+4. What are the known limitations, biases, or potential uses of this dataset? What is _missing_?
+5. In what types of projects or studies could this dataset be appropriately used?
 
 ### Homework Links
 
