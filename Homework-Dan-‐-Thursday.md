@@ -18,7 +18,7 @@
 
 - [Missing Data](https://github.com/MimiOnuoha/missing-datasets)
 - [Datasets for Datasheets](https://arxiv.org/pdf/1803.09010.pdf)
-- [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api) by Jer Thorp
+- [Data v. Information](http://eleven.fibreculturejournal.org/fcj-067-art-against-information-case-studies-in-data-practice/)
 
 ### Tutorials
 
