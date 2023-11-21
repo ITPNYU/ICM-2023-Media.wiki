@@ -1,4 +1,9 @@
-## APIs that might be interesting
+## APIs and Data Sources that might be interesting
+
+* [NYC Open Data](https://opendata.cityofnewyork.us/)
+* [USGS Data](https://www.usgs.gov/programs/earthquake-hazards/earthquakes)
+* [Nasa Climate Data](https://data.giss.nasa.gov/gistemp/)
+* [Kaggle](https://www.kaggle.com/)
 * [ProgrammableWeb](http://www.programmableweb.com/)
 * http://en.wikipedia.org/wiki/List_of_open_APIs
 * https://gist.github.com/afeld/4952991
