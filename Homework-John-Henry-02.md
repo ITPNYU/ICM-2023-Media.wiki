@@ -317,7 +317,7 @@ from Ellen (mostly).
 
 #### Text
 
-- [Text Syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+- [Text Syllabus resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md)
 - p5 examples
   - [text points perlin noise](https://editor.p5js.org/jht1493/sketches/FoN8-xraX)
   - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
@@ -345,7 +345,7 @@ from Ellen (mostly).
 
 #### Data & APIs
 
-- [Data Syllabus resources](https://github.com/ITPN`YU/ICM-2023-Media/blob/master/weeks/06_data.md)
+- [Data Syllabus resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/06_data.md)
 - p5 examples
   - [loadJSON covid-19](https://editor.p5js.org/jht1493/sketches/JG-Wh7SQz)
   - [loadJSON covid19 graph](https://editor.p5js.org/jht1493/sketches/1ZajWH3S8)
