@@ -1,7 +1,7 @@
 ## Week 12
 
 * RESOURCES FROM CLASS:
-   - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+   - [Text](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
