@@ -12,6 +12,7 @@
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
       * What does it mean to understanding something?
    - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - Extra: [Next Gen ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
 
 * ADDITIONAL RESOURCES
    * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md#going-further)
