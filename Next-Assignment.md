@@ -65,7 +65,7 @@
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
-   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
+   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh) | [Drum Samples](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
    - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
    - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
