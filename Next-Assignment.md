@@ -14,8 +14,8 @@
    - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
 
 * ADDITIONAL RESOURCES
-   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#going-further)
-   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/06_data.md#data-apis-and-json)
 
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1e-54yK8uJiTzIFRuPpSIfqoki-u7rBqB/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
