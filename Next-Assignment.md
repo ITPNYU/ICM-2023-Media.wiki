@@ -5,7 +5,7 @@
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
-   - [Re-order Words](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+   - [Re-order Words](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/1wyz0RlFnuqqYK_VXalLM1YCIlzwHRA4r?usp=sharing)
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
 
 * READ AND WATCH:
