@@ -748,4 +748,4 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 - Welcome and general notes
 - Final project presentations
-- Course evaluation (link TBA)
+- [Course evaluation](https://go.blueja.io/sDkhiZZQ60mreeB0YthmRw)
