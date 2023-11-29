@@ -53,7 +53,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [JSON Parsing](https://icm.kmoene.com/p/325065-2901)
-- Angel -- [blog](https://angelwong.notion.site/Week-5-MTA-api-explorations-446762023abf454882c0234da5f78d55?pvs=4)
+- Angel -- [Failed MTA Api retrieval :(](https://angelwong.notion.site/Week-5-MTA-api-explorations-446762023abf454882c0234da5f78d55?pvs=4)
 
 ## Week 3: Sound and Body
 
