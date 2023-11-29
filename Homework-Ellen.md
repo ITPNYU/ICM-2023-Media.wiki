@@ -679,7 +679,10 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Carrie Wang's [Lost and Found](https://carriesijiawang.com/portfolio_page/lost-and-found/) and [related course on chatbots](https://carriesijiawang.com/chatbots-syllabus/)
   - [Stephanie Dinkins and Bina48](https://www.stephaniedinkins.com/conversations-with-bina48.html)
 - Change the pitch of a sound with [.rate()](https://p5js.org/reference/#/p5.SoundFile/rate) and see examples in [Week 10](https://p5js.org/reference/#/p5.SoundFile/rate) for doing so with specific ratios to make notes
-- On working with ml5 pose estimation models and text: [Maya Man PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/), [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai), and [Finger Talk by Chelsi Cocking, Lingdong Huang, and Zach Lieberman](https://www.media.mit.edu/projects/finger-talk/overview/)
+- On working with ml5 pose estimation models and text
+  - [Maya Man PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/)
+  - [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai)
+  - [Finger Talk by Chelsi Cocking, Lingdong Huang, and Zach Lieberman](https://www.media.mit.edu/projects/finger-talk/overview/)
 - For those interested in projection: [p5.mapper](https://github.com/jdeboi/p5.mapper)
 - On working with next-gen ml5 on a larger Canvas: [Get webcam + next-gen ml5 f23](https://editor.p5js.org/enickles/sketches/8QcRRW73w) (use Chrome)
 
