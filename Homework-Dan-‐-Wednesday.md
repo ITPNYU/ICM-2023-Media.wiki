@@ -53,7 +53,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [JSON Parsing](https://icm.kmoene.com/p/325065-2901)
-- Angel -- [Failed MTA Api retrieval :(](https://angelwong.notion.site/Week-5-MTA-api-explorations-446762023abf454882c0234da5f78d55?pvs=4)
+- Angel -- [MTA api to haphazard lines](https://angelwong.notion.site/Week-5-MTA-api-explorations-446762023abf454882c0234da5f78d55?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/tr6C-zVft)
 - Matthew -- [Color Palette Generator Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/-ARwBaPUT)
 - Astro -- [JSON Dump sketch of Air Quality](https://editor.p5js.org/sl7882/sketches/2x_jcZZSa)
 
