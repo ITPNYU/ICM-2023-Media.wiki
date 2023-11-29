@@ -57,6 +57,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 - Matthew -- [Color Palette Generator Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/-ARwBaPUT)
 - Astro -- [JSON Dump sketch of Air Quality](https://editor.p5js.org/sl7882/sketches/2x_jcZZSa), [Spirit animal with no exit](https://editor.p5js.org/sl7882/sketches/vK8JTHzMZ)
 - Henrique -- [OpenAI API](https://henriquestockler.notion.site/OpenAI-API-215917ed484748cf9d04c9925cb31706?pvs=4)
+- Alan -- [Blog](https://itp.alan.ooo/icm-news-reader/), [News Reader](https://editor.p5js.org/alanvww/sketches/ZLgieN4fG) -- [HandPose Detection for scrolling](https://editor.p5js.org/alanvww/sketches/6-htlr2Vf)
 
 ## Week 3: Sound and Body
 
