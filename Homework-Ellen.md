@@ -661,6 +661,26 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - Final project proposals
 - Discuss final project user testing
 
+### Related projects and resources
+- ml5's [ImageClassifier](https://learn.ml5js.org/#/reference/image-classifier)
+- On saving the current canvas as an image in p5
+  - [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
+  - For timing canvas saves see p5 examples for [Week 9](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Ellen)
+- Generate a gif from a p5 sketch and save it to a file with [saveGif()](https://p5js.org/reference/#/p5/saveGif)
+- *A geometry of music: harmony and counterpoint in the extended common practice* ([online book available in the library](https://bobcat.library.nyu.edu/permalink/f/ci13eu/nyu_aleph003515798))
+- Coding Train: [Circle [shape] morphing and related examples](https://thecodingtrain.com/challenges/81-circle-morphing)
+- On mirrors
+  - [Danny Rozin's mirrors](https://www.smoothware.com/danny/) including [Self Centered Mirror 2003](https://www.smoothware.com/danny/selfcenteredmirror.html) 
+  - Yang Yang's mirrors: [No One Wanna See U](https://itp.nyu.edu/shows/spring2018/no-one-wanna-see-u/) and [Simple Mirror](https://itp.nyu.edu/shows/winter2017/simple-mirror/)
+  - NUUM collective's [Doppelgänger](https://nuum.co/project/doppelganger) and related conversation 0:00 / 1:14:48
+[MAXforum: Art Of Movement Mapping](https://www.youtube.com/watch?v=hqDnna6dqFY)
+- On AI conversations
+  - [REBUILDING BABEL](https://itp.nyu.edu/shows/spring2023/projects/#10186-rebuilding-babel) by Karina Chow, Dror Margalit, Maryia Markhvida
+  - Carrie Wang's [Lost and Found](https://carriesijiawang.com/portfolio_page/lost-and-found/) and [related course on chatbots](https://carriesijiawang.com/chatbots-syllabus/)
+  - [Stephanie Dinkins and Bina48](https://www.stephaniedinkins.com/conversations-with-bina48.html)
+- Change the pitch of a sound with [.rate()](https://p5js.org/reference/#/p5.SoundFile/rate) and see examples in [Week 10](https://p5js.org/reference/#/p5.SoundFile/rate) for doing so with specific ratios to make notes
+- On working with ml5 pose estimation models and text: [Maya Man PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/) and [Finger Talk by Chelsi Cocking, Lingdong Huang, and Zach Lieberman](https://www.media.mit.edu/projects/finger-talk/overview/)
+
 ### Assignment due at the start of next class
 
 - FINAL PROJECT PROTOTYPE
