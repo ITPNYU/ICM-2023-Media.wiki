@@ -52,6 +52,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [JSON Parsing](https://icm.kmoene.com/p/325065-2901)
 
 ## Week 3: Sound and Body
 
