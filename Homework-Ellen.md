@@ -672,7 +672,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - On mirrors
   - [Danny Rozin's mirrors](https://www.smoothware.com/danny/) including [Self Centered Mirror 2003](https://www.smoothware.com/danny/selfcenteredmirror.html) 
   - Yang Yang's mirrors: [No One Wanna See U](https://itp.nyu.edu/shows/spring2018/no-one-wanna-see-u/) and [Simple Mirror](https://itp.nyu.edu/shows/winter2017/simple-mirror/)
-  - NUUM collective's [Doppelgänger](https://nuum.co/project/doppelganger) and related conversation 0:00 / 1:14:48
+  - NUUM collective's [Doppelgänger](https://nuum.co/project/doppelganger) and related conversation 
 [MAXforum: Art Of Movement Mapping](https://www.youtube.com/watch?v=hqDnna6dqFY)
 - On AI conversations
   - [REBUILDING BABEL](https://itp.nyu.edu/shows/spring2023/projects/#10186-rebuilding-babel) by Karina Chow, Dror Margalit, Maryia Markhvida
