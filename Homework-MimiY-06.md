@@ -33,6 +33,7 @@
    *Elaine& Christina--[Music](https://editor.p5js.org/Elainevul/sketches/rR7_-RZnf)
    * Zongze and Diana -- [ICM Music](https://editor.p5js.org/zongzechan/sketches/hbQZQHBLd)
    * Melika - Lucy  -- [Instinct; Heartbeat; Exploration](https://lucy-kira.notion.site/Sound-Lucy-Melika-9a47eaabee094472bbb2b27b86c3d05f), [Sound Lucy&Melika](https://editor.p5js.org/Greenfishyy/sketches/A1vr1QUMo)
+   * Penny & Vio -- [Music](https://editor.p5js.org/pk2785/sketches/dUXnYjTsL) | [Blog](https://www.taapani.com/itp-computational-media/class-10)
 
 ***
 
