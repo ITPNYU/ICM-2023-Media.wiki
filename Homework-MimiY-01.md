@@ -21,6 +21,7 @@
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1e-54yK8uJiTzIFRuPpSIfqoki-u7rBqB/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+   - Check out the [project inspiration page](https://github.com/ITPNYU/ICM-2023-Code/wiki/Inspiration).
 
 ***
 
