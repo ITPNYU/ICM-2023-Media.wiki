@@ -36,6 +36,8 @@
    * Penny & Vio -- [Blog](https://www.taapani.com/itp-computational-media/class-10) | [Music](https://editor.p5js.org/pk2785/sketches/dUXnYjTsL)
    * Andres & Lois --[Sound](https://editor.p5js.org/af4670/sketches/QqQA4_8zn)
    * Proud & Meiyi -- [Sound](https://editor.p5js.org/ca2969/full/iLV0ybuAa)
+   * Caakyire and Andy -- [Pose Classifier](https://editor.p5js.org/and-the-night/sketches/KdbtqgElo)
+
 ***
 
 
