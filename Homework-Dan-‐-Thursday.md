@@ -60,7 +60,6 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 - Fiona -- [blog](https://fionawshuxuan.notion.site/DATA-note-91881bd013f44520a61551902edc7171)
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Media-Data-6d02419410bc42c8a2e1722d2e8313ec?pvs=4),[Pi](https://editor.p5js.org/georgiachen/sketches/6Y07bp50K) ,[sketch](https://editor.p5js.org/georgiachen/sketches/BZciJkIQs)
 - wallis -- [sketch](https://editor.p5js.org/wcm9947/full/Beu6SUB5a) 
-- Parth -- [blog](https://www.notion.so/parthawe/Week-4-Data-ff5a4d7902954119ae49f5684606036f?pvs=4)
 
 
 ## Week 3: Sound and Body
