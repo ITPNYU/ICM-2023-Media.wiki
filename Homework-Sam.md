@@ -139,6 +139,7 @@ _other html/css resources if you are curious_
 ---
 **links we talked about**   
 [download github folder service](https://download-directory.github.io/)  
+[p5 loading web fonts reference](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts)  
  
 ---
 **do**:
