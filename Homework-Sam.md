@@ -138,6 +138,7 @@ _other html/css resources if you are curious_
  
 ---
 **links we talked about**   
+[download github folder service](https://download-directory.github.io/)  
  
 ---
 **do**:
