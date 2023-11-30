@@ -30,6 +30,7 @@
       * Orpheus: [Polysynthesizer](https://tough-zydeco-00a.notion.site/Week-13-abc37814b6274a64a57dc570d8e522cb)
       * Yuke: [Parameterized FlowField](https://noble-crate-609.notion.site/Week-12-final-12ca6a4877a643c98900aba6041e8021)
       * Lan: [Heart Rate Clock](https://yichunlan.com/ICM_media_week13)
+      * Han: [The Garden of Forking Paths - Text + Image](https://hanblog.cargo.site/blog-12-1)
 
 ***
 
