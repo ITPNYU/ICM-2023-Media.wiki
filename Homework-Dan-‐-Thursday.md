@@ -59,7 +59,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 - Lejing -- [blog cont. previous week](https://lejingqiu.notion.site/Week-10-11-sound-data-8747b2b50dab4fb0a6513313be4a8465?pvs=4)
 - Fiona -- [blog](https://fionawshuxuan.notion.site/DATA-note-91881bd013f44520a61551902edc7171)
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Media-Data-6d02419410bc42c8a2e1722d2e8313ec?pvs=4),[Pi](https://editor.p5js.org/georgiachen/sketches/6Y07bp50K) ,[sketch](https://editor.p5js.org/georgiachen/sketches/BZciJkIQs)
-- wallis -- [NYT sketch](https://editor.p5js.org/wcm9947/full/Beu6SUB5a)[NASA sketch](https://editor.p5js.org/wcm9947/sketches/irEZtgDCN)
+- wallis -- [NYT sketch](https://editor.p5js.org/wcm9947/full/Beu6SUB5a),[NASA sketch](https://editor.p5js.org/wcm9947/sketches/irEZtgDCN)
 
 
 ## Week 3: Sound and Body
