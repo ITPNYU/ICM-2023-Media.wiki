@@ -54,6 +54,8 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- Shun -- [blog](https://docs.google.com/document/d/1xp2dEVwrdUNR2u_h_Sn0VpaTUJtYTDN1p4C-kSnEZ9w/edit?usp=sharing)
+
 
 ## Week 3: Sound and Body
 
