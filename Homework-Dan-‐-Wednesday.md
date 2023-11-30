@@ -45,6 +45,10 @@ For next class, please write a short post proposing a sketch you'd like to prese
 - What challenges do you expect to face? What are you unsure of (technically or conceptually)?
 - Who is this for? (What is your audience?)
 
+### Proposal Links
+
+- name -- [blog title](url to blog)
+
 ## Week 4: Data and APIs
 
 [Additional Reading and Resources](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/06_data.md)
