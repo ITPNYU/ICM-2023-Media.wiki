@@ -22,6 +22,11 @@
    - [Complete this Worksheet](https://docs.google.com/document/d/1e-54yK8uJiTzIFRuPpSIfqoki-u7rBqB/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
    - Check out the [project inspiration page](https://github.com/ITPNYU/ICM-2023-Code/wiki/Inspiration).
+   - 2022 Finals:
+      * Anvay + Peter: [Karaoke for One](https://wp.nyu.edu/peterzhang_itpblog/icm-final-project-karaoke-for-one/)
+      * Orpheus: [Polysynthesizer](https://tough-zydeco-00a.notion.site/Week-13-abc37814b6274a64a57dc570d8e522cb)
+      * Yuke: [Parameterized FlowField](https://noble-crate-609.notion.site/Week-12-final-12ca6a4877a643c98900aba6041e8021)
+      * Lan: [Heart Rate Clock](https://yichunlan.com/ICM_media_week13)
 
 ***
 
