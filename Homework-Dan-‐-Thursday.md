@@ -57,6 +57,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 - Shun -- [blog](https://docs.google.com/document/d/1xp2dEVwrdUNR2u_h_Sn0VpaTUJtYTDN1p4C-kSnEZ9w/edit?usp=sharing)
 - Michal --[Blog](https://www.notion.so/michalshoshan/week-12-data-b18d6869fd6e401091dd40fe077fcf69?pvs=4)
 - Lejing -- [blog cont. previous week](https://lejingqiu.notion.site/Week-10-11-sound-data-8747b2b50dab4fb0a6513313be4a8465?pvs=4)
+- Fiona -- [blog](https://fionawshuxuan.notion.site/DATA-note-91881bd013f44520a61551902edc7171)
 
 
 ## Week 3: Sound and Body
