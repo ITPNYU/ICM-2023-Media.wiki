@@ -86,7 +86,7 @@ _other html/css resources if you are curious_
 [class 10 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)   
 [class 10 slides](https://drive.google.com/file/d/1QU4yLq3OgO0GvAB2KM5Pu70JfQlkSmI5/view?usp=sharing)  
 [demo -- mic record](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-mic-record/sketch.js)  
-[demo -- uploading sound file](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-sound/sketch.js)
+[demo -- uploading sound file](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-sound/sketch.js)  
 [demo -- mic level to control](https://github.com/samheckle/icm-fall-2023/blob/main/week10/demo-mic/sketch.js)  
  
 ---
@@ -104,3 +104,43 @@ _other html/css resources if you are curious_
       * Prepare 2-5 words to describe the sound as it progresses over the 60s.
       * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
       * Email me by EOD (ie 5pm) people you _don't_ want to work with and I will randomly assign at 5.30pm. 
+
+---
+
+
+# Week 11
+
+**resources from class**:   
+[class 11 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/04_sound.md)   
+
+ 
+---
+**links we talked about**   
+ 
+---
+**do**:
+1. DUE 11/30:
+  * Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
+      * What parameters of sound are you working with? Texture, rhythm, melody, something else?
+      * Prepare 2-5 words to describe the sound as it progresses over the 60s.
+      * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+
+---
+
+
+# Week 12
+
+**resources from class**:   
+[class 12 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/05_text.md)   
+[text assets](https://github.com/samheckle/icm-fall-2023/tree/main/text-assets)  
+
+ 
+---
+**links we talked about**   
+ 
+---
+**do**:
+1. 
+  
+
