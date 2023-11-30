@@ -23,6 +23,9 @@
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
    - Check out the [project inspiration page](https://github.com/ITPNYU/ICM-2023-Code/wiki/Inspiration).
    - 2022 Finals:
+      * Elif: [Fake or Real](https://zelifergin.cargo.site/Computational-Media-Week-12)
+      * Tom: [Self-Portrait Builder](https://editor.p5js.org/TomXia/sketches/8K0-0c1MK)
+      * Kota: [Particle Sound Visualizer](https://pewter-pull-70b.notion.site/Particle-Palette-Sound-Visualization-a997eb16943f4b9c861c0cadafeae314)
       * Anvay + Peter: [Karaoke for One](https://wp.nyu.edu/peterzhang_itpblog/icm-final-project-karaoke-for-one/)
       * Orpheus: [Polysynthesizer](https://tough-zydeco-00a.notion.site/Week-13-abc37814b6274a64a57dc570d8e522cb)
       * Yuke: [Parameterized FlowField](https://noble-crate-609.notion.site/Week-12-final-12ca6a4877a643c98900aba6041e8021)
