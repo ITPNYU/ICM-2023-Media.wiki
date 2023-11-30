@@ -13,6 +13,7 @@
 - [Additional Reading and Resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md)
 - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 - [Text and Drawing Worksheet](https://docs.google.com/document/d/1e-54yK8uJiTzIFRuPpSIfqoki-u7rBqB/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+- Examples from class: [text()](https://editor.p5js.org/icm/sketches/4p3oM-q5t), [charAt(), substring()](https://editor.p5js.org/icm/sketches/uDlr12fqm), [split()](https://editor.p5js.org/icm/sketches/KBwutOO0i)
 
 ### Word Counting
 
