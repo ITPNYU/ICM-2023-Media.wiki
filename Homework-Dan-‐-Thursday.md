@@ -55,6 +55,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Shun -- [blog](https://docs.google.com/document/d/1xp2dEVwrdUNR2u_h_Sn0VpaTUJtYTDN1p4C-kSnEZ9w/edit?usp=sharing)
+- Michal --[Blog](https://www.notion.so/michalshoshan/week-12-data-b18d6869fd6e401091dd40fe077fcf69?pvs=4)
 
 
 ## Week 3: Sound and Body
