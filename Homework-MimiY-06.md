@@ -35,6 +35,7 @@
    * Melika - Lucy  -- [Instinct; Heartbeat; Exploration](https://lucy-kira.notion.site/Sound-Lucy-Melika-9a47eaabee094472bbb2b27b86c3d05f), [Sound Lucy&Melika](https://editor.p5js.org/Greenfishyy/sketches/A1vr1QUMo)
    * Penny & Vio -- [Blog](https://www.taapani.com/itp-computational-media/class-10) | [Music](https://editor.p5js.org/pk2785/sketches/dUXnYjTsL)
    * Andres & Lois --[Sound](https://editor.p5js.org/af4670/sketches/QqQA4_8zn)
+   * Proud & Meiyi -- [Sound](https://editor.p5js.org/ca2969/full/iLV0ybuAa)
 ***
 
 
