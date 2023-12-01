@@ -743,9 +743,9 @@ A big part of learning at ITP is learning from each other. Share your work and i
       short video (~2 min) of the experience.
   - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 
-## Week 14 • Dec 12 • Final Project Presentations 🙌
+## Week 14 • Dec 12 • Final Project Presentations
 
 ### In class
 
 - Welcome and general notes
-- Final project presentations
+- Final project presentations 🙌
