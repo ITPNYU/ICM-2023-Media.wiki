@@ -708,6 +708,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 - User testing
 - Discuss final project documentation and presentations
+- [Course evaluation](https://go.blueja.io/sDkhiZZQ60mreeB0YthmRw)
 
 ### Assignment due at the start of next class
 
@@ -748,4 +749,3 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 - Welcome and general notes
 - Final project presentations
-- [Course evaluation](https://go.blueja.io/sDkhiZZQ60mreeB0YthmRw)
