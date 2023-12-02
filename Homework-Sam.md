@@ -133,6 +133,7 @@ _other html/css resources if you are curious_
 
 **resources from class**:   
 [class 12 syllabus](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/05_text.md)   
+[class 12 slides](https://drive.google.com/file/d/1tTj_ZBAERsGdUKk6Kjew2qloezbVAva5/view?usp=sharing)  
 [text assets](https://github.com/samheckle/icm-fall-2023/tree/main/text-assets)  
 
  
@@ -140,9 +141,26 @@ _other html/css resources if you are curious_
 **links we talked about**   
 [download github folder service](https://download-directory.github.io/)  
 [p5 loading web fonts reference](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts)  
+[strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)  
+[for...of](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of)  
+[concat()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)  
+[replace()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace)  
+[regular expressions](https://regexr.com/)  
+[demo -- text](https://editor.p5js.org/samheckle/sketches/8MfzaIx1s)  
+[demo -- interactive letter class](https://editor.p5js.org/samheckle/sketches/N1Nl53Y8h)  
+[demo -- loading web fonts and text from files](https://editor.p5js.org/samheckle/sketches/w8E_eUWix)  
+[demo -- cleaning up files with regex](https://editor.p5js.org/samheckle/sketches/eFxSEk9xP)  
  
 ---
 **do**:
-1. 
+1. DUE 12/7 -- BLOG POST PROPOSAL
+   * Write a short post proposing a sketch you'd like to present in the final class. You can document your idea any way you like, but here are some prompts to help you get started.
+   * In one sentence, what is it you hope to create?
+   * What topics, assignments, or other material from this semester are you drawing from? What other inspirations, resources, references do you hope to draw from?
+   * What challenges do you expect to face? What are you unsure of (technically or conceptually)?
+   * Who is this for? (What is your audience?)
+2. DUE 12/14 -- FINAL PRESENTATION
+   * This is low stress, but not low effort. You should be able to have a high level conversation about your project and explain why each design choice was made.
+
   
 
