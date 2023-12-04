@@ -399,6 +399,10 @@ You have two weeks to complete your final project.
 
 ### [Week 13 Slides](https://docs.google.com/presentation/d/1ykOnqFfaupGmO9DCUwx_-4dRrAKERzdyE9ajAz93GbQ/edit#slide=id.p)
 
+### In class
+
+- Final Project work in progress review
+
 ### Assignment Final Project Presentation
 
 - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Ideas for what you can shape your presentation:
