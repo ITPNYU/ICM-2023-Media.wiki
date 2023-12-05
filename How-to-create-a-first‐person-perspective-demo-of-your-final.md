@@ -1,3 +1,5 @@
+### Rehearse your demo for someone who is unfamiliar with your project.
+
 ### If you are presenting an experience...
    * Set the mood: Lights, window shades?
    * Describe the physical set-up. _Use pictures and diagrams to show us rather than trying to explain it verbally._
