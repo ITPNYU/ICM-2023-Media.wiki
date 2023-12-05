@@ -736,7 +736,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
       the instructors or demonstrated for the course.
   - PART 3 • Prepare a ~4-5 minute presentation to demonstrate what your project
     does that emphasizes its computational aspects. Feel free to include any
-    questions to direct feedback after your presentation.  
+    questions to direct feedback after your presentation. [How to create a first‐person perspective demo of your final](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final).
     - If your project is interactive, be prepared to share a live sketch online.
       Aim to share a project running full-screen.
     - If your project involves physical interaction, as a backup, prepare a
