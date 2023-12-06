@@ -1,3 +1,27 @@
+## Week 13: FINAL PRESENTATION!
+* RESOURCES FROM CLASS:
+   - [Data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
+   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-) | [Commented](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
+   - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
+   - [The animal didn't cross the road...](https://drive.google.com/file/d/11myio0QJw8tApAQ-YAEuqWd5jQoUK2Ar/view?usp=sharing) which is from [this excellent but dense article about LLM](https://medium.com/@b.terryjack/deep-learning-the-transformer-9ae5e9c5a190).
+   - [Nostrils-Smile-Eyebrows](https://editor.p5js.org/icm4.0/sketches/y52yEUbMJ)
+   - [ml5](https://ml5js.org/)
+   - [Teachable Machine](https://teachablemachine.withgoogle.com/)
+ 
+* DO: 
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied _**computational thinking**_ to shape the project. Remember it is still a 1-week assignment.
+   - Prepare (which means rehearse!) a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. See instructions here: [How to create a first-person perspective demo of your project.](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final)
+   - Rehearse your presentation for someone who is not familiar with your project. This will help you pace it and also identify gaps in your presentation.
+   - Post documentation in the form of a blog post. 
+      - Address the questions / requirements outlined in the [How-to instructions](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final).
+      - If your project was a collaboration, explain what part you did.
+
+#### Homework Links
+
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
+***
+
 ## Week 12
 
 * RESOURCES FROM CLASS:
