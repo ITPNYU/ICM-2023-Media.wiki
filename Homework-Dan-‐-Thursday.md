@@ -47,9 +47,10 @@ For next class, please write a short post proposing a sketch you'd like to prese
 
 ### Proposal Links
 
+Linna [word counting 75%](https://editor.p5js.org/linnazhou/sketches/SjLgzwGib), proposal: a continuation on visualizing the word count data
+
 - name -- [blog title](url to blog)
 
-Linna [word counting 75%](https://editor.p5js.org/linnazhou/sketches/SjLgzwGib)
 ---
 
 ## Week 4: Data and APIs
