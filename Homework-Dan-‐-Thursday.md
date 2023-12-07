@@ -55,6 +55,7 @@ For next class, please write a short post proposing a sketch you'd like to prese
 - Sangyu -- [Blog](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-Proposal-623962b021e64453b4fbc0103587c03b)
 
 --- Wallis --[blog](https://wallismb.notion.site/ICM-Project-Proposal-5470c300e2924e368a57cdf95831c05d?pvs=4),[sketch](https://editor.p5js.org/wcm9947/sketches/CrdiuqS6e)
+- Parth -- [Blog](https://www.notion.so/parthawe/Week-5-Proposal-581413d7620842b98c0c425d333bbd41?pvs=4)
 
 
 ## Week 4: Data and APIs
