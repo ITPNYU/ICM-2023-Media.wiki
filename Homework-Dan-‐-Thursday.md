@@ -52,6 +52,7 @@ For next class, please write a short post proposing a sketch you'd like to prese
 - Linna -- [word counting 75%](https://editor.p5js.org/linnazhou/sketches/SjLgzwGib), proposal: a continuation on visualizing the word count data
 - Michal -- [Blog](https://www.notion.so/michalshoshan/Week-13-04bf5e2958a546aeba82fe4e64569d36?pvs=4)
 - Sofia -- [nothing much](https://editor.p5js.org/buymecheesecake/sketches/B07lVMxRl), [just for fun](https://editor.p5js.org/buymecheesecake/sketches/O00_opuEM), [read it or not blog](https://buymecheesecake.notion.site/Week-11-Final-Project-Proposal-e7261e5451b5429b9f5361edae3f60c4?pvs=4)
+- Sangyu -- [Blog](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-Proposal-623962b021e64453b4fbc0103587c03b)
 
 ---
 
