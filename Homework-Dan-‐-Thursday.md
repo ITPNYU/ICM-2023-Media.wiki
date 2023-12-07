@@ -49,6 +49,7 @@ For next class, please write a short post proposing a sketch you'd like to prese
 
 - name -- [blog title](url to blog)
 
+Linna [word counting 75%](https://editor.p5js.org/linnazhou/sketches/SjLgzwGib)
 ---
 
 ## Week 4: Data and APIs
@@ -273,3 +274,4 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 - Michal -- [Blog](https://www.notion.so/michalshoshan/Week-08-YAY-eb556340f1b84849bdeb8771b04eedc7), [sketch, use your lighter to draw](https://editor.p5js.org/mbs9316/full/tmdvGIODe)
 - Georgia -- [Blog](https://georgiachen.notion.site/ICM-MEDIA-Week1-ca08ecff824f4c4497922a9da3d86027?pvs=4), [sketch](https://editor.p5js.org/georgiachen/full/RZ8oHIEA9)
 - Wallis -- [Blog](), [slit-scan capture](https://editor.p5js.org/wcm9947/full/FYBhUP5bx), [slit-scan capture RGB (fail)](https://editor.p5js.org/wcm9947/full/wjfF55g2O)
+- Linna - [pixel art](https://editor.p5js.org/linnazhou/sketches/Nz-1YyU3-)
