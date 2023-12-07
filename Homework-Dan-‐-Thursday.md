@@ -54,7 +54,7 @@ For next class, please write a short post proposing a sketch you'd like to prese
 - Sofia -- [nothing much](https://editor.p5js.org/buymecheesecake/sketches/B07lVMxRl), [just for fun](https://editor.p5js.org/buymecheesecake/sketches/O00_opuEM), [read it or not blog](https://buymecheesecake.notion.site/Week-11-Final-Project-Proposal-e7261e5451b5429b9f5361edae3f60c4?pvs=4)
 - Sangyu -- [Blog](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-Proposal-623962b021e64453b4fbc0103587c03b)
 
----
+--- Wallis --[blog](https://wallismb.notion.site/ICM-Project-Proposal-5470c300e2924e368a57cdf95831c05d?pvs=4),[sketch](https://editor.p5js.org/wcm9947/sketches/CrdiuqS6e)
 
 ## Week 4: Data and APIs
 
