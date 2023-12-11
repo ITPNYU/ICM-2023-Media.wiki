@@ -420,6 +420,6 @@ You have two weeks to complete your final project.
 
 ## Week 14 Final Project Presentation
 
-### [Week 14 Slides]()
+### [Week 14 Slides](https://docs.google.com/presentation/d/1Q59N5njnzMD--_hpw0jb16jua5WIlDC_EqEhZ43P7i0/edit#slide=id.p)
 
 ---
