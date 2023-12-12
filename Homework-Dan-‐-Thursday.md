@@ -12,24 +12,24 @@
 
 Final Project presentations can be demonstrations and do not require a slide deck, however, you might find slides useful to help you plan and structure your demo and discussion. Plan for ~5 minutes! Here is a randomized order, please add your documentation link next to your name!
 
-- 12:10 👋 Hi!
-- 12:15: Fay
-- 12:24: Georgia
-- 12:33: Sao
-- 12:42: Sofia
-- 12:51: Shun
-- 1:00: Muqing
-- 1:09: Linna
-- 1:18: ☕️ BREAK 🍹
-- 1:28: Sangyu
-- 1:37: Michal
-- 1:46: Wallis
-- 1:55: Kyrie
-- 2:04: Leijing
-- 2:13: Fiona
-- 2:22: Parth
-- 2:31: Iris
-- 2:40: ❤️ Thank you! ❤️
+- 👋 Hi!
+- Fay
+- Georgia
+- Sao
+- Sofia
+- Shun
+- Muqing
+- Linna
+- Sangyu
+- ☕️ BREAK 🍹
+- Michal
+- Wallis
+- Kyrie
+- Leijing
+- Fiona
+- Parth
+- Iris
+- ❤️ Thank you! ❤️
 
 ## Week 6: Beyond p5.js
 
