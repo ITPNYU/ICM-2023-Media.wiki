@@ -12,24 +12,24 @@
 
 Final Project presentations can be demonstrations and do not require a slide deck, however, you might find slides useful to help you plan and structure your demo and discussion. Plan for ~5 minutes! Here is a randomized order, please add your documentation link next to your name!
 
-- 12:10 👋 Hi!
-- 12:15: Baiyuan
-- 12:24: Matthew
-- 12:33: Cathy
-- 12:42: LovelyA72
-- 12:51: Ruby
-- 1:00: Angel
-- 1:09: Astro
-- 1:18: ☕️ BREAK 🍹
-- 1:28: Long
-- 1:37: Lingyi
-- 1:46: Myrah
-- 1:55: Jenny
-- 2:04: Fatima and Arya
-- 2:13: Damon
-- 2:22: Henrique
-- 2:31: Alan
-- 2:40: ❤️ Thank you! ❤️
+- 👋 Hi!
+- Baiyuan
+- Matthew
+- Cathy
+- LovelyA72
+- Ruby
+- Angel
+- Astro
+- ☕️ BREAK 🍹
+- Long
+- Lingyi
+- Myrah
+- Jenny
+- Fatima and Arya
+- Damon
+- Henrique
+- Alan
+- ❤️ Thank you! ❤️
 
 ## Week 6: Beyond p5.js
 
