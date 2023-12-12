@@ -8,6 +8,47 @@
 
 ---
 
+## Week 7: Sharing Sketches!
+
+Final Project presentations can be demonstrations and do not require a slide deck, however, you might find slides useful to help you plan and structure your demo and discussion. Plan for ~5 minutes! Here is a randomized order, please add your documentation link next to your name!
+
+- 12:10 👋 Hi!
+- 12:15: Baiyuan
+- 12:24: Matthew
+- 12:33: Cathy
+- 12:42: LovelyA72
+- 12:51: Ruby
+- 1:00: Angel
+- 1:09: Astro
+- 1:18: ☕️ BREAK 🍹
+- 1:28: Long
+- 1:37: Lingyi
+- 1:46: Myrah
+- 1:55: Jenny
+- 2:04: Fatima and Arya
+- 2:13: Damon
+- 2:22: Henrique
+- 2:31: Alan
+- 2:40: ❤️ Thank you! ❤️
+
+## Week 6: Beyond p5.js
+
+- [Code Editors, Terminal+Shell, Node.js, and more](Beyond-p5.js)
+
+### Assignment
+
+- Complete your end of semester sketch and prepare to present in class next week! See Week 5 below for guidelines.
+- Prepare (which means rehearse!) a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Some ideas that might help: [How to create a first-person perspective demo of your project.](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final)
+- Post documentation in the form of a blog post. It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+  - Title
+  - Sketch link
+  - One sentence description
+  - Project summary (250-500 words)
+  - Inspiration: How did you become interested in this idea?
+  - Audience/Context: Who is this for? How will people experience it?
+  - Code references: What examples, tutorials, references did you use to create the project?
+  - Next steps: If you had more time to work on this, what would you do next?
+
 ## Week 5: Text Data (Visualizing and Analyzing)
 
 - [Additional Reading and Resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md)

@@ -8,6 +8,47 @@
 
 ---
 
+## Week 7: Sharing Sketches!
+
+Final Project presentations can be demonstrations and do not require a slide deck, however, you might find slides useful to help you plan and structure your demo and discussion. Plan for ~5 minutes! Here is a randomized order, please add your documentation link next to your name!
+
+- 12:10 👋 Hi!
+- 12:15: Fay
+- 12:24: Georgia
+- 12:33: Sao
+- 12:42: Sofia
+- 12:51: Shun
+- 1:00: Muqing
+- 1:09: Linna
+- 1:18: ☕️ BREAK 🍹
+- 1:28: Sangyu
+- 1:37: Michal
+- 1:46: Wallis
+- 1:55: Kyrie
+- 2:04: Leijing
+- 2:13: Fiona
+- 2:22: Parth
+- 2:31: Iris
+- 2:40: ❤️ Thank you! ❤️
+
+## Week 6: Beyond p5.js
+
+- [Code Editors, Terminal+Shell, Node.js, and more](Beyond-p5.js)
+
+### Assignment
+
+- Complete your end of semester sketch and prepare to present in class next week! See Week 5 below for guidelines.
+- Prepare (which means rehearse!) a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Some ideas that might help: [How to create a first-person perspective demo of your project.](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final)
+- Post documentation in the form of a blog post. It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+  - Title
+  - Sketch link
+  - One sentence description
+  - Project summary (250-500 words)
+  - Inspiration: How did you become interested in this idea?
+  - Audience/Context: Who is this for? How will people experience it?
+  - Code references: What examples, tutorials, references did you use to create the project?
+  - Next steps: If you had more time to work on this, what would you do next?
+
 ## Week 5: Text Data (Visualizing and Analyzing)
 
 - [Additional Reading and Resources](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md)
@@ -47,16 +88,13 @@ For next class, please write a short post proposing a sketch you'd like to prese
 
 ### Proposal Links
 
-
 - name -- [blog title](url to blog)
 - Linna -- [word counting 75%](https://editor.p5js.org/linnazhou/sketches/SjLgzwGib), proposal: a continuation on visualizing the word count data
 - Michal -- [Blog](https://www.notion.so/michalshoshan/Week-13-04bf5e2958a546aeba82fe4e64569d36?pvs=4)
 - Sofia -- [nothing much](https://editor.p5js.org/buymecheesecake/sketches/B07lVMxRl), [just for fun](https://editor.p5js.org/buymecheesecake/sketches/O00_opuEM), [read it or not blog](https://buymecheesecake.notion.site/Week-11-Final-Project-Proposal-e7261e5451b5429b9f5361edae3f60c4?pvs=4)
 - Sangyu -- [Blog](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-Proposal-623962b021e64453b4fbc0103587c03b)
-
---- Wallis --[blog](https://wallismb.notion.site/ICM-Project-Proposal-5470c300e2924e368a57cdf95831c05d?pvs=4),[sketch](https://editor.p5js.org/wcm9947/sketches/CrdiuqS6e)
+- Wallis --[blog](https://wallismb.notion.site/ICM-Project-Proposal-5470c300e2924e368a57cdf95831c05d?pvs=4),[sketch](https://editor.p5js.org/wcm9947/sketches/CrdiuqS6e)
 - Parth -- [Blog](https://www.notion.so/parthawe/Week-5-Proposal-581413d7620842b98c0c425d333bbd41?pvs=4)
-
 
 ## Week 4: Data and APIs
 
