@@ -48,6 +48,7 @@ For next class, please write a short post proposing a sketch you'd like to prese
 ### Proposal Links
 
 - name -- [blog title](url to blog)
+- Astro -- [Blog](https://i.gyazo.com/af0da1a1f79110e6463863b3b5fe9731.mp4), [Attempt_01_fail_Astro](https://editor.p5js.org/sl7882/sketches/HEUNuz78b), [Attempt_02_fail_Astro](https://editor.p5js.org/sl7882/sketches/ofvJOc-Zr), [Attempt_03_success_ChatGPT](https://editor.p5js.org/sl7882/sketches/Mh4056nZv)
 
 ## Week 4: Data and APIs
 
