@@ -20,8 +20,8 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Ruby
 - Angel
 - Astro
-- ☕️ BREAK 🍹
 - Long
+- ☕️ BREAK 🍹
 - Lingyi
 - Myrah
 - Jenny
