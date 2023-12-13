@@ -28,7 +28,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Fatima and Arya
 - Damon
 - Henrique
-- Alan
+- Alan -- [Blog:Rainbow Cycle](https://itp.alan.ooo/rainbow-cycle-enhanced-rainbow-webcam-drawing/)
 - ❤️ Thank you! ❤️
 
 ## Week 6: Beyond p5.js
