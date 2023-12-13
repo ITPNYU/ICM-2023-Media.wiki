@@ -14,7 +14,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 
 - 👋 Hi!
 - Baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/12/13/intro-to-comp-media-week-14/)
-- Matthew
+- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG)
 - Cathy
 - LovelyA72
 - Ruby
