@@ -16,7 +16,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/12/13/intro-to-comp-media-week-14/)
 - Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG), [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwelve)
 - Cathy [Sketch](https://lichenxu0519.github.io/a_bagel_a_day/)
-- LovelyA72
+- LovelyA72 [Theremin With A Twist](https://icm.kmoene.com/p/252470-1314)
 - Ruby
 - Angel -- [Contagious colors](https://angelw22.github.io/ITP-ICM-final/) || Documentation: [Blog](https://angelwong.notion.site/Final-Colour-connect-665b68024f854a0cbfebf4d3c8cb5b85?pvs=4), [repo frontend](https://github.com/angelw22/ITP-ICM-final),  [repo server](https://github.com/angelw22/ITP-ICM-final-backend)
 - Astro
