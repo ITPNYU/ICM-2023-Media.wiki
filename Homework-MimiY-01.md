@@ -24,7 +24,7 @@
    * Sahal Ali -- [a braid](https://s-ahal.notion.site/Week-13-Presentation-8a2659af9c1442eabbcb0e0c273d7496?pvs=4)
    * Shohnigor -- [feel water](https://editor.p5js.org/Shohnigor/full/yMWH3wgkX), [final presentation](https://lacy-lung-69c.notion.site/Final-e34da1d1b58b4158aca8cdaa35af0fc7?pvs=4)
    * Zoey -- [Magic Touch](https://editor.p5js.org/ZoeyFerguson0/sketches/eUUm8cRK6)
-   * Xinyu -- [snake game](https://editor.p5js.org/XinyuZhang00/sketches/70BpxhzXL)
+   * Xinyu -- [snake game](https://editor.p5js.org/XinyuZhang00/sketches/70BpxhzXL),[snake game new](https://editor.p5js.org/XinyuZhang00/full/qVOU-l3AP)
    * Yidan -- [kaleidoscope](https://editor.p5js.org/proxima-j/sketches/5ZJR732ex)
 
 ***
