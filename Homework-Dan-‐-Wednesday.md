@@ -22,7 +22,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Astro -- [Blog](https://i.gyazo.com/af0da1a1f79110e6463863b3b5fe9731.mp4), [Attempt_01_fail_Astro](https://editor.p5js.org/sl7882/sketches/HEUNuz78b), [Attempt_02_fail_Astro](https://editor.p5js.org/sl7882/sketches/ofvJOc-Zr), [Attempt_03_success_ChatGPT](https://editor.p5js.org/sl7882/sketches/Mh4056nZv), [Past_sketch_Inspiration](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS)
 - Long
 - ☕️ BREAK 🍹
-- Lingyi -- [Soggy Sunday](https://editor.p5js.org/Lingyili/sketches/Cz8DDqaGU)
+- Lingyi -- [sketch](https://editor.p5js.org/Lingyili/sketches/Cz8DDqaGU),[Blog](https://www.notion.so/Soggy-Sunday-db5bd4b1e5a94ccaa134482a661e4766?pvs=4)
 - Myrah
 - Jenny
 - Fatima and Arya
