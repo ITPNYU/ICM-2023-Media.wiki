@@ -26,7 +26,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Myrah
 - Jenny
 - Fatima and Arya
-- Damon -- Blog(https://wp.nyu.edu/shanghai-dc/2023/12/13/webcam-particles-processing-kinect-test-processing-spout-unreal-engine/)
+- Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/12/13/webcam-particles-processing-kinect-test-processing-spout-unreal-engine/)
 - Henrique
 - Alan -- [Blog:Rainbow Cycle](https://itp.alan.ooo/rainbow-cycle-enhanced-rainbow-webcam-drawing/)
 - ❤️ Thank you! ❤️
