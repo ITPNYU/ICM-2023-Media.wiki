@@ -13,7 +13,7 @@
 Final Project presentations can be demonstrations and do not require a slide deck, however, you might find slides useful to help you plan and structure your demo and discussion. Plan for ~5 minutes! Here is a randomized order, please add your documentation link next to your name!
 
 - 👋 Hi!
-- Baiyuan
+- Baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/12/13/intro-to-comp-media-week-14/)
 - Matthew
 - Cathy
 - LovelyA72
