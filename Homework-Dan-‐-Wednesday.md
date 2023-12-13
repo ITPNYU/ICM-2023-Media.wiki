@@ -17,7 +17,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG), [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwelve)
 - Cathy [Sketch](https://lichenxu0519.github.io/a_bagel_a_day/)
 - LovelyA72 [Theremin With A Twist](https://icm.kmoene.com/p/252470-1314)
-- Ruby
+- Ruby [NFT Gallery](https://avaladapp.com/#/nft)
 - Angel -- [Contagious colors - not working 😭](https://angelw22.github.io/ITP-ICM-final/) || Documentation: [Blog](https://angelwong.notion.site/Final-Colour-connect-665b68024f854a0cbfebf4d3c8cb5b85?pvs=4), [repo frontend](https://github.com/angelw22/ITP-ICM-final),  [repo server](https://github.com/angelw22/ITP-ICM-final-backend)
 - Astro -- [Blog](https://i.gyazo.com/af0da1a1f79110e6463863b3b5fe9731.mp4), [Attempt_01_fail_Astro](https://editor.p5js.org/sl7882/sketches/HEUNuz78b), [Attempt_02_fail_Astro](https://editor.p5js.org/sl7882/sketches/ofvJOc-Zr), [Attempt_03_success_ChatGPT](https://editor.p5js.org/sl7882/sketches/Mh4056nZv), [Past_sketch_Inspiration](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS)
 - Long
