@@ -20,7 +20,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Ruby [NFT Gallery](https://avaladapp.com/#/nft)
 - Angel -- [Contagious colors](https://angelw22.github.io/ITP-ICM-final/) || Documentation: [Blog](https://angelwong.notion.site/Final-Colour-connect-665b68024f854a0cbfebf4d3c8cb5b85?pvs=4), [repo frontend](https://github.com/angelw22/ITP-ICM-final),  [repo server](https://github.com/angelw22/ITP-ICM-final-backend)
 - Astro -- [Blog](https://i.gyazo.com/af0da1a1f79110e6463863b3b5fe9731.mp4), [Attempt_01_fail_Astro](https://editor.p5js.org/sl7882/sketches/HEUNuz78b), [Attempt_02_fail_Astro](https://editor.p5js.org/sl7882/sketches/ofvJOc-Zr), [Attempt_03_success_ChatGPT](https://editor.p5js.org/sl7882/sketches/Mh4056nZv), [Past_sketch_Inspiration](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS)
-- Long
+- Long -- https://editor.p5js.org/zy2907/sketches/KjStym3AW
 - ☕️ BREAK 🍹
 - Lingyi -- [Sketch](https://editor.p5js.org/Lingyili/sketches/Cz8DDqaGU),[Blog](https://www.notion.so/Soggy-Sunday-db5bd4b1e5a94ccaa134482a661e4766?pvs=4)
 - Myrah -- Main site: [website](https://vortexish.glitch.me/) | [code](https://glitch.com/edit/#!/vortexish) NOT working!!!!!, 
