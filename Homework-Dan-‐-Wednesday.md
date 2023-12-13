@@ -22,7 +22,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Astro
 - Long
 - ☕️ BREAK 🍹
-- Lingyi
+- Lingyi (https://editor.p5js.org/Lingyili/sketches/Cz8DDqaGU)
 - Myrah
 - Jenny
 - Fatima and Arya
