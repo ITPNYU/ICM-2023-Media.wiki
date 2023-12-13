@@ -14,7 +14,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 
 - 👋 Hi!
 - Baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/12/13/intro-to-comp-media-week-14/)
-- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG), [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwelve)
+- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG), [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwelve)
 - Cathy
 - LovelyA72
 - Ruby
@@ -137,7 +137,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [JSON Parsing](https://icm.kmoene.com/p/325065-2901)
 - Angel -- [MTA api to haphazard lines](https://angelwong.notion.site/Week-5-MTA-api-explorations-446762023abf454882c0234da5f78d55?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/tr6C-zVft)
-- Matthew -- [Color Palette Generator Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/-ARwBaPUT)
+- Matthew -- [Color Palette Generator Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/-ARwBaPUT), [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTen)
 - Astro -- [JSON Dump sketch of Air Quality](https://editor.p5js.org/sl7882/sketches/2x_jcZZSa), [Spirit animal with no exit](https://editor.p5js.org/sl7882/sketches/vK8JTHzMZ)
 - Henrique -- [OpenAI API](https://henriquestockler.notion.site/OpenAI-API-215917ed484748cf9d04c9925cb31706?pvs=4)
 - Alan -- [Blog](https://itp.alan.ooo/icm-news-reader/), [News Reader](https://editor.p5js.org/alanvww/sketches/ZLgieN4fG) -- [HandPose Detection for scrolling](https://editor.p5js.org/alanvww/sketches/6-htlr2Vf) (Not working :( )
