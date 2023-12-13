@@ -18,7 +18,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Cathy
 - LovelyA72
 - Ruby
-- Angel -- [Contagious colors](https://angelw22.github.io/ITP-ICM-final/) || Documentation: [Blog](https://angelwong.notion.site/Final-Colour-connect-665b68024f854a0cbfebf4d3c8cb5b85?pvs=4), [Github repo frontend](https://github.com/angelw22/ITP-ICM-final),  [Github repo server](https://github.com/angelw22/ITP-ICM-final-backend)
+- Angel -- [Contagious colors](https://angelw22.github.io/ITP-ICM-final/) || Documentation: [Blog](https://angelwong.notion.site/Final-Colour-connect-665b68024f854a0cbfebf4d3c8cb5b85?pvs=4), [repo frontend](https://github.com/angelw22/ITP-ICM-final),  [repo server](https://github.com/angelw22/ITP-ICM-final-backend)
 - Astro
 - Long
 - ☕️ BREAK 🍹
