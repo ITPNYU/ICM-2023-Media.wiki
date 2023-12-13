@@ -23,7 +23,8 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Long
 - ☕️ BREAK 🍹
 - Lingyi -- [Sketch](https://editor.p5js.org/Lingyili/sketches/Cz8DDqaGU),[Blog](https://www.notion.so/Soggy-Sunday-db5bd4b1e5a94ccaa134482a661e4766?pvs=4)
-- Myrah -- Main site[website](https://vortex-modified.glitch.me/) | [code](https://glitch.com/edit/#!/vortex-modified) NOT working!!!!!, [base sketch](https://editor.p5js.org/myrahsa/sketches/r_eTA3pyO), backup site [website](https://vortex-modified.glitch.me/) | [code](https://glitch.com/edit/#!/vortexish)
+- Myrah -- Main site: [website](https://vortex-modified.glitch.me/) | [code](https://glitch.com/edit/#!/vortex-modified) NOT working!!!!!, 
+ [base sketch](https://editor.p5js.org/myrahsa/sketches/r_eTA3pyO), backup site: [website](https://vortex-modified.glitch.me/) | [code](https://glitch.com/edit/#!/vortexish)
 - Jenny
 - Fatima and Arya
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/12/13/webcam-particles-processing-kinect-test-processing-spout-unreal-engine/)
