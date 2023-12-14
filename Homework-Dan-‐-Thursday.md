@@ -26,7 +26,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Wallis - 
 - Kyrie - [Flora](https://editor.p5js.org/hy1698/sketches/8-yJkq3bX)
 - Leijing - 
-- Fiona - 
+- Fiona - [huggy](https://fionawshuxuan.notion.site/Hugggy-1794522fcc8a45e5910c5bd39eb2b808)
 - Parth - [Finals](https://www.notion.so/parthawe/Week-7-Presentation-5d22dd569efa410881fc7728bd629900?pvs=4) 
 - Iris - 
 - ❤️ Thank you! ❤️
