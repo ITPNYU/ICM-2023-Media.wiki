@@ -21,6 +21,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Caakyire -- [ICM Finals](https://caakyire.nationtonstudios.com/icm-finals-interactive-drum-kit), [PCOM_ICM_Finals_virtual_drums](https://editor.p5js.org/caakyire/full/LDUKqaAxA)
    * Penny -- [Blog](https://www.taapani.com/itp-computational-media/final) , [Final ICM : water flow](https://editor.p5js.org/pk2785/full/CjtqjbnZ2)
+   * Proud --  [Final](https://editor.p5js.org/ca2969/full/-Lv6JgOuc)
 
 ***
 
