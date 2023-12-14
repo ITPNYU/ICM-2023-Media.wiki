@@ -18,7 +18,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Sao - [Flock of Particle](https://ruddy-turquoise-2b2.notion.site/Final-Project-bad5618aa14e4182af436dabb3ddc1c1?pvs=4)
 - Sofia - [You don't have to read it blog](https://buymecheesecake.notion.site/Danicorn-29677c0d69d74c26b9e1fb702f4d06e8?pvs=4)
 - Shun - [Hello World](https://docs.google.com/document/d/1iVX8xaD1IcSqGryE6K26qgU3h10iXTcDwhgQHYvG2N0/edit?usp=sharing)
-- Muqing - 
+- Muqing - [sketch](https://editor.p5js.org/mwang23/full/dOvodjEMH), [Blog post](https://www.notion.so/Week-7-Sharing-Sketches-769d5fdab9064b8ab7fcc582eb08b492?pvs=4) 
 - Linna - 
 - Sangyu - [Christmasy Photo Booth](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-for-real-66bc6c6a40cf49a68c744d3cec00c7f7)
 - ☕️ BREAK 🍹
