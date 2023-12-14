@@ -24,7 +24,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - ☕️ BREAK 🍹
 - Michal - [Narrative principles](https://www.notion.so/michalshoshan/Week-14-Narrative-principles-a71ab4ddf90543bd8c3bc8944c17033f?pvs=4)
 - Wallis - 
-- Kyrie - 
+- Kyrie - [Flora](https://editor.p5js.org/hy1698/sketches/8-yJkq3bX)
 - Leijing - 
 - Fiona - 
 - Parth - 
