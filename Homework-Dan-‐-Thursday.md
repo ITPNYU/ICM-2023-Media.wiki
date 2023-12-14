@@ -20,7 +20,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Shun - [Hello World](https://docs.google.com/document/d/1iVX8xaD1IcSqGryE6K26qgU3h10iXTcDwhgQHYvG2N0/edit?usp=sharing)
 - Muqing - 
 - Linna - 
-- Sangyu - [Christmasy Photo Booth] (https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-for-real-66bc6c6a40cf49a68c744d3cec00c7f7)
+- Sangyu - [Christmasy Photo Booth](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-for-real-66bc6c6a40cf49a68c744d3cec00c7f7)
 - ☕️ BREAK 🍹
 - Michal - 
 - Wallis - 
