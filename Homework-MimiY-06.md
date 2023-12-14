@@ -24,6 +24,8 @@
    * Proud --  [Final](https://editor.p5js.org/ca2969/full/-Lv6JgOuc)
    * Diana -- [Blog Final](https://giddy-heart-51b.notion.site/ICM-Final-0077dad2865143a7956669b671885d56?pvs=4), [Sketch](https://editor.p5js.org/thisistherealdiana/full/EnLlivEUj)66
    * Lucy -- [Blog](https://www.notion.so/lucy-kira/Final-Project-Camera-Effect-4e42b4f0406a4cdc98f91e7ccf9e2b6a), [Sketch](https://editor.p5js.org/Greenfishyy/sketches/3iUobgVHU)
+   * Melika -- [Slides](https://docs.google.com/presentation/d/1hN9BWv6B6pdmXJJwQncCWoHYEuzXV3C4kTe27qa4Fpw/edit?usp=sharing) [Sketch](https://editor.p5js.org/mvlikaa/sketches/jiy_yR_JW)
+
 
 ***
 
