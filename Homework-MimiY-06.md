@@ -22,7 +22,8 @@
    * Caakyire -- [ICM Finals](https://caakyire.nationtonstudios.com/icm-finals-interactive-drum-kit), [PCOM_ICM_Finals_virtual_drums](https://editor.p5js.org/caakyire/full/LDUKqaAxA)
    * Penny -- [Blog](https://www.taapani.com/itp-computational-media/final) , [Final ICM : water flow](https://editor.p5js.org/pk2785/full/CjtqjbnZ2)
    * Proud --  [Final](https://editor.p5js.org/ca2969/full/-Lv6JgOuc)
-   * Diana -- [Blog Final](https://giddy-heart-51b.notion.site/ICM-Final-0077dad2865143a7956669b671885d56?pvs=4), [Sketch](https://editor.p5js.org/thisistherealdiana/full/EnLlivEUj)
+   * Diana -- [Blog Final](https://giddy-heart-51b.notion.site/ICM-Final-0077dad2865143a7956669b671885d56?pvs=4), [Sketch](https://editor.p5js.org/thisistherealdiana/full/EnLlivEUj)66
+   *Lucy -- [Blog] (https://www.notion.so/lucy-kira/Final-Project-Camera-Effect-4e42b4f0406a4cdc98f91e7ccf9e2b6a) , [Final Sketch] (https://editor.p5js.org/Greenfishyy/sketches/3iUobgVHU)
 
 ***
 
