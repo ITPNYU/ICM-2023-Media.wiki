@@ -18,7 +18,7 @@
 
 #### Homework Links
 
-   * Your Name -- [Talk to Me](https://editor.p5js.org/TammyJain1998/sketches/l4C3FW-aV)
+   * Your Name -- [Talk to Me](https://editor.p5js.org/TammyJain1998/sketches/l4C3FW-aV), [Blog](https://www.notion.so/Final-cdbbed9114df4ede8acb0b16e6af9e2f?pvs=4)
    * Cassidy Chen -- [ITP Is A Washing Machine](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&p=5e2ac8fce9a14db79bf355cec47c969b&pm=s)
    * Josh Sun -- [The Inheritance](https://josh-sun.com/itp-blog#/icm-coding/)
    * Sahal Ali -- [a braid](https://s-ahal.notion.site/Week-13-Presentation-8a2659af9c1442eabbcb0e0c273d7496?pvs=4)
