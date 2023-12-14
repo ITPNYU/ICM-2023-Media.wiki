@@ -17,7 +17,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Georgia - 
 - Sao - 
 - Sofia - [You don't have to read it blog](https://buymecheesecake.notion.site/Danicorn-29677c0d69d74c26b9e1fb702f4d06e8?pvs=4)
-- Shun - 
+- Shun - [Hello World](https://docs.google.com/document/d/1iVX8xaD1IcSqGryE6K26qgU3h10iXTcDwhgQHYvG2N0/edit?usp=sharing)
 - Muqing - 
 - Linna - 
 - Sangyu - 
