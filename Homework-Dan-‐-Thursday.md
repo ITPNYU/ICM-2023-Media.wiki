@@ -16,7 +16,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Fay - [Final](https://www.faycai.com/icm/final)
 - Georgia - 
 - Sao - 
-- Sofia - 
+- Sofia - [You don't have to read it](https://buymecheesecake.notion.site/Danicorn-29677c0d69d74c26b9e1fb702f4d06e8?pvs=4)
 - Shun - 
 - Muqing - 
 - Linna - 
