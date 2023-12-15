@@ -27,6 +27,7 @@
    * Melika -- [Slides](https://docs.google.com/presentation/d/1hN9BWv6B6pdmXJJwQncCWoHYEuzXV3C4kTe27qa4Fpw/edit?usp=sharing) [Sketch](https://editor.p5js.org/mvlikaa/sketches/jiy_yR_JW)
    * Christina -- [Blog](https://www.notion.so/rhodamined/Final-Project-Love-Language-cb6b5db7eeb74765850a5385fbd2b0ec), [Github](https://github.com/rhodamined/ITP_Projecting/tree/master/ICM%20Final)
    * Elaine -- [Blog](https://editor.p5js.org/Elainevul/full/u9bvh_zbJ)
+   * Vio -- [Blog](https://docs.google.com/presentation/d/1ih_LcAI2HkKQcNKauY358ZCuKJMvbd1QYvhr_fjpaTg/edit?usp=sharing)
 
 
 
