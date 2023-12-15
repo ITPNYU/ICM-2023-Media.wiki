@@ -25,7 +25,7 @@
    * Shohnigor -- [feel water](https://editor.p5js.org/Shohnigor/full/yMWH3wgkX), [final presentation](https://lacy-lung-69c.notion.site/Final-e34da1d1b58b4158aca8cdaa35af0fc7?pvs=4)
    * Zoey -- [Magic Touch](https://editor.p5js.org/ZoeyFerguson0/sketches/eUUm8cRK6)
    * Xinyu -- [snake game](https://editor.p5js.org/XinyuZhang00/sketches/70BpxhzXL),[snake game new](https://editor.p5js.org/XinyuZhang00/full/qVOU-l3AP)
-   * Yidan -- [kaleidoscope](https://editor.p5js.org/proxima-j/sketches/5ZJR732ex)
+   * Yidan -- [kaleidoscope](https://editor.p5js.org/proxima-j/sketches/5ZJR732ex),[blog](https://yidanpcomp2023.notion.site/ICM-Final-fe5395ed33b7456cb9d66b4bbc69df1b?pvs=4)
    * Octavio -- [Tone drive](https://editor.p5js.org/OctavioFM/sketches/pLFOL0fyC)
 ***
 
