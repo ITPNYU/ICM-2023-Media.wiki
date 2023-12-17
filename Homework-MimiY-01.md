@@ -27,6 +27,7 @@
    * Xinyu -- [snake game](https://editor.p5js.org/XinyuZhang00/sketches/70BpxhzXL),[snake game new](https://editor.p5js.org/XinyuZhang00/full/qVOU-l3AP)
    * Yidan -- [kaleidoscope](https://editor.p5js.org/proxima-j/sketches/5ZJR732ex),[blog](https://yidanpcomp2023.notion.site/ICM-Final-fe5395ed33b7456cb9d66b4bbc69df1b?pvs=4)
    * Octavio -- [Tone drive](https://editor.p5js.org/OctavioFM/sketches/pLFOL0fyC)
+   * Chienn - [Synesthesia simulation](https://editor.p5js.org/chienntai/sketches/nJQosjwlo)
 ***
 
 ## Week 12
