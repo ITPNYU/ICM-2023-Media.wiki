@@ -28,7 +28,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Leijing - 
 - Fiona - [hugggy](https://fionawshuxuan.notion.site/Hugggy-1794522fcc8a45e5910c5bd39eb2b808)
 - Parth - [Finals](https://www.notion.so/parthawe/Week-7-Presentation-5d22dd569efa410881fc7728bd629900?pvs=4) 
-- Iris - 
+- Iris - [Finals](https://bw0914.notion.site/Final-675ccad788db476081d024ff573fe3d1?pvs=4) 
 - ❤️ Thank you! ❤️
 
 ## Week 6: Beyond p5.js
