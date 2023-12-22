@@ -14,7 +14,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 
 - 👋 Hi!
 - Baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/12/13/intro-to-comp-media-week-14/)
-- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG), [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwelve)
+- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/FQtE3kNSG), [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week14)
 - Cathy [Sketch](https://lichenxu0519.github.io/a_bagel_a_day/)
 - LovelyA72 [Theremin With A Twist](https://icm.kmoene.com/p/252470-1314)
 - Ruby [NFT Gallery](https://avaladapp.com/#/nft)
@@ -89,7 +89,7 @@ For next class, please write a short post proposing a sketch you'd like to prese
 
 ### Proposal Links
 
-- name -- [blog title](url to blog)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week13)
 
 
 ## Week 4: Data and APIs
@@ -138,7 +138,7 @@ Write a "data biography" (Thank you to Ellen Nickles for this term) for your dat
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [JSON Parsing](https://icm.kmoene.com/p/325065-2901)
 - Angel -- [MTA api to haphazard lines](https://angelwong.notion.site/Week-5-MTA-api-explorations-446762023abf454882c0234da5f78d55?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/tr6C-zVft)
-- Matthew -- [Color Palette Generator Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/-ARwBaPUT), [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTen)
+- Matthew -- [Color Palette Generator Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/-ARwBaPUT), [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week12)
 - Astro -- [JSON Dump sketch of Air Quality](https://editor.p5js.org/sl7882/sketches/2x_jcZZSa), [Spirit animal with no exit](https://editor.p5js.org/sl7882/sketches/vK8JTHzMZ)
 - Henrique -- [OpenAI API](https://henriquestockler.notion.site/OpenAI-API-215917ed484748cf9d04c9925cb31706?pvs=4)
 - Alan -- [Blog](https://itp.alan.ooo/icm-news-reader/), [News Reader](https://editor.p5js.org/alanvww/sketches/ZLgieN4fG) -- [HandPose Detection for scrolling](https://editor.p5js.org/alanvww/sketches/6-htlr2Vf) (Not working :( )
@@ -196,7 +196,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [ToF Theremin](https://icm.kmoene.com/p/210760-1504)
-- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekNine), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/MuH74FX_X)
+- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week11), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/MuH74FX_X)
 - Damon -- [blog](https://wp.nyu.edu/shanghai-dc/2023/11/15/icm-media-week-03/)
 - Myrah -- [sketch](https://editor.p5js.org/myrahsa/sketches/Gr4ugtqlv)
 - Alan -- [blog](https://itp.alan.ooo/week-3-music/), [p5-arduino-instrument](https://editor.p5js.org/alanvww/sketches/_7cqPTrlc) -- [HandPose Piano (Not Finished)](https://editor.p5js.org/alanvww/sketches/8LSBoeWLI)
@@ -255,7 +255,7 @@ Document your process and the challenges you faced in a blog post. Include visua
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Angel -- [blog](https://angelwong.notion.site/Week-2-Fish-game-7658b81fd7d54d0eb9c77884808e871d?pvs=4), [sketch v1](https://editor.p5js.org/angelw2/sketches/pBTjwIpCg), [sketch v2 - latest ml5 library](https://editor.p5js.org/angelw2/sketches/Hk2WsbkCy)
-- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekEight), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
+- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week10), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/sHkfsW_m0)
 - Baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/2VppmwCjV)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4) [blog](https://rubyqianru.cargo.site/Machine-Learning)
 - Alan -- [blog](https://itp.alan.ooo/week-2-machine-learning/) -- [Sketch](https://editor.p5js.org/alanvww/sketches/GrRZDgGsc)
@@ -303,7 +303,7 @@ This is much too much to go through, pick and choose what interests you! I'll gi
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Angel -- [blog](https://angelwong.notion.site/Week-1-Lab-A-blur-tool-459adc73739c4f79a088ad9c6f918835?pvs=4), [sketch](https://editor.p5js.org/angelw2/sketches/Qiri1IlmD)
-- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekSeven), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/xc0KwUhpE)
+- Matthew -- [blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week9), [sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/xc0KwUhpE)
 - Alan -- [Blog](https://itp.alan.ooo/week-1-rainbow-painting/), [Rainbow Painting](https://editor.p5js.org/alanvww/sketches/S1weMm-2D)
 - LovelyA72 [Pixels](https://icm.kmoene.com/p/113254-0600)
 - Ruby -- [sketch](https://editor.p5js.org/qz2432/sketches/2IUvTtNz4)
