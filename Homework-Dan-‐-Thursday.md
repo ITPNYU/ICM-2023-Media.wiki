@@ -23,7 +23,7 @@ Final Project presentations can be demonstrations and do not require a slide dec
 - Sangyu - [Christmasy Photo Booth](https://www.notion.so/sangyu-chen/End-of-Semester-Sketch-for-real-66bc6c6a40cf49a68c744d3cec00c7f7)
 - ☕️ BREAK 🍹
 - Michal - [Narrative principles](https://www.notion.so/michalshoshan/Week-14-Narrative-principles-a71ab4ddf90543bd8c3bc8944c17033f?pvs=4)
-- Wallis - 
+- Wallis - [Updated blog](https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4) 
 - Kyrie - [Flora](https://editor.p5js.org/hy1698/sketches/8-yJkq3bX)
 - Leijing - 
 - Fiona - [hugggy](https://fionawshuxuan.notion.site/Hugggy-1794522fcc8a45e5910c5bd39eb2b808)
