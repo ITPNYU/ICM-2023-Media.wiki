@@ -29,7 +29,8 @@
    * Elaine -- [Blog](https://editor.p5js.org/Elainevul/full/u9bvh_zbJ)
    * Vio -- [Blog](https://docs.google.com/presentation/d/1ih_LcAI2HkKQcNKauY358ZCuKJMvbd1QYvhr_fjpaTg/edit?usp=sharing)
    * Meiyi -- [Blog](https://meiyizhou.notion.site/ICM-Final-2a91c97848914a08aaf1ccf9691f8377?pvs=4) 
-   * Zongze -- [Blog](https://www.notion.so/zochen/Final-35b2c12bc63044468b439f8cdf9e1b68?pvs=4), [Github](https://github.com/Zer02z2/sound-transforming-bottle.git)
+   * Zongze -- [Blog](https://www.notion.so/zochen/Final-35b2c12bc63044468b439f8cdf9e1b68?pvs=4), [Github](https://github.com/Zer02z2/sound-transforming-bottle.git) 
+   * Lois -- [Blog](https://www.notion.so/qiuyaohelois/Mirror-self-Documentation-9d17ef6a55eb4acf8daa2aac7b28ccf1?pvs=4), [p5js](https://editor.p5js.org/qh2207/sketches/oAP-zIEYn) ,[p5js](https://editor.p5js.org/qh2207/sketches/_84_u0E6c)
 
 
 
